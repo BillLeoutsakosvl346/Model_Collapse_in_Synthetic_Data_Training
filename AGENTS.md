@@ -24,7 +24,7 @@ Cambridge Engineering IIB research on recursive synthetic-data training with OPT
 - Preserve published paths, raw records, historical schemas and indexed bytes. New analyses use new destinations; never overwrite authored reports automatically.
 - Credentials, local PDFs/proposal, checkpoints and bulk arrays stay out of Git. Local research lives in ignored `literature/papers/` and `docs/project/`.
 - `.state/registry/` and `.state/ledger.json` are authoritative; `runs/` holds recovery workspaces. Housekeeping must not move, delete or replace private state. Fetched historical controls cannot replace current ownership.
-- Preserve historical recovery storage until adequate recovery is verified. Metadata/probe checks do not establish full checkpoint/dataset restoration; stopped storage continues billing.
+- Keep measurements, reports, examples, configurations and provenance. Trained weights, optimizer states and regenerable bulk arrays are temporary: discard them after their declared uses. The user's 3 December instruction supersedes indefinite model retention and bulk-recovery prerequisites; see [artifact retention](docs/artifact-retention.md).
 - Preserve source archives, certificates and exact legacy data-contract algorithms. Compatibility aliases keep old imports working; canonical implementation belongs in the documented subpackage.
 
 ## Cloud boundaries
@@ -32,6 +32,8 @@ Cambridge Engineering IIB research on recursive synthetic-data training with OPT
 - Act only on task-owned resources, verifying the full run/launch/Pod/volume association. Default to one GPU; exceptions require their exact recorded authorization. The three named high-fraction jobs have an explicit parallel exception in current state.
 - Do not duplicate active/completed runs or resume completed compute. Recheck stock, pricing, credentials, budget, private recovery and independent shutdown before separately authorized paid work.
 - Never purchase credits, enable automatic/backup payments or use paid Hugging Face compute. Enforce recorded cumulative, allocation, reserve and setup limits together.
+- Default to results-only retention: no permanent model archive or duplicate paid backup volume. Keep only checkpoints required by the active scientific loop. Export/checksum small results, then automatically delete task-owned Pods and paid volumes, with independent bounded failure cleanup. Adapt and test the old retain-every-stage lifecycle before another paid launch.
+- Archive a specifically requested checkpoint only within verified free Hugging Face capacity; do not introduce paid storage elsewhere. Record deliberately discarded artifacts and unavailable post-hoc/resume capabilities rather than claiming full recovery.
 - Acceptance binds the actual runtime and scientific protocol. Changed execution code needs fresh GPU acceptance before paid training; old certificates remain historical evidence. A cleanup does not itself authorize cloud validation or launch.
 - Offline tests/reporting must not provision resources. Keep the watchdog stdlib-only and independent of SSH, laptop, browser and agent lifetimes.
 

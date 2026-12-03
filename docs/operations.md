@@ -2,6 +2,8 @@
 
 Use [current state](current-state.md) for recorded run/authorization, [AGENTS.md](../AGENTS.md) for stable rules, and the [catalogue](../experiments/catalog.yaml) for exact configurations. This is a shared runbook; historical commands and receipts are not new execution authority.
 
+**Retention changed on 3 December 2026:** the [artifact policy](artifact-retention.md) requires keeping measurements and disposing of temporary models/paid working storage. Older full-model-backup, reserve and bulk-restoration procedures below describe the legacy implementation. Adapt and test its cleanup lifecycle before another paid launch.
+
 ## Environments and credentials
 
 Python 3.12 is tested. Follow the [README installation](../README.md#install-and-check-offline) for local CPU PyTorch and pinned dependencies. Local inspection/reporting does not need full checkpoint downloads. Remote environments reuse the official image's GPU PyTorch; do not replace it with a CPU wheel.
@@ -112,12 +114,16 @@ Reporting is offline: it uses saved measurements and writes a new output directo
 
 ## Retention and cleanup
 
+New work uses [results-only retention](artifact-retention.md): verify exported measurements, deliberately discard model/state/bulk artifacts after their declared uses, and remove the task-owned Pod/volumes. Full model restoration is no longer a prerequisite for discarding those models. Preserve accurate recovery/disposal scope.
+
+The following command and recovery gates describe **legacy runs**, not an implementation of the new automatic policy:
+
 ```powershell
 python -m model_collapse cleanup RUN_ID
 ```
 
 Cleanup deletes external resources and requires matching ownership plus adequate recovery. Paired cleanup requires both arms; campaign cleanup requires all three jobs. Metadata/probe-only full-run recovery does not authorize deleting its volume. Temporary smoke cleanup can use its explicit verified remote bulk-restore audit when supported. An interrupted campaign with jobs never created needs separately recorded recovery of every existing artifact and ownership-checked operator cleanup; it cannot claim successful three-job acceptance.
 
-Historical volumes and the active run's volume are listed in [current state](current-state.md#completed-work-and-recovery-obligations). Preserve them during repository cleanup. Storage continues billing after compute stops; read live prices before financial decisions. Verify provider read-back and close the storage ledger interval after actual deletion.
+Historical resource identities are listed in [current state](current-state.md#completed-work-and-recovery-obligations); the latest snapshot supersedes older live-status/retention statements. Check provider state before assuming a disk exists. Storage continues billing after compute stops. Verify provider read-back and close storage ledger intervals after deletion.
 
 The [manual shutdown-timeout probe](../scripts/operations/README.md) also rents a GPU. It must never run implicitly during installation, tests or reporting. Source archives, private control records and recovery workspaces are not disposable caches.

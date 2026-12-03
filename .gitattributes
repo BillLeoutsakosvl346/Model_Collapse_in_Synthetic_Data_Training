@@ -164,3 +164,5 @@
 # Preserve the presentation's frozen numerical and authorship evidence on Windows.
 /presentations/2026-11-17_research-update/** -text whitespace=cr-at-eol,-blank-at-eof
 /scripts/presentations/*.py text eol=lf
+# Preserve the exact instructions superseded by the disposable-model policy.
+/docs/history/2026-12-03_pre-retention-policy-*.txt -text whitespace=cr-at-eol

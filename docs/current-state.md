@@ -1,6 +1,16 @@
 # Current recorded state
 
-Snapshot refreshed on 16 November 2026. Recorded state is not a live check. Previous snapshots and dated receipts retain earlier authorization/execution chronology.
+Snapshot refreshed on 3 December 2026. Recorded state is not a live check. Previous snapshots and dated receipts retain earlier authorization/execution chronology.
+
+## Current artifact policy: keep measurements, discard models
+
+On **3 December 2026**, the user instructed us to train, evaluate, keep the research measurements and discard model weights/state after their required uses. The [artifact policy](artifact-retention.md) supersedes the older instructions below to preserve every working/recovery volume or require bulk model restoration before cleanup. Published results, source archives and private control records remain protected. This instruction increases no spending limit.
+
+The 3 December live audit found **no Pods, network volumes, global volumes or serverless endpoints**. Provider audit entries record system deletions on 1 December. Older EXITED/retained-resource statements below are historical; those disks must not be assumed available. Bulk checkpoints surviving outside Runpod have not been newly verified. Private audit reads are saved in `.state/audits/2026-12-03_runpod-storage-cost-audit.json`.
+
+The legacy launcher code still retains working disks and full backup copies. **This documentation update does not implement automatic deletion or certify a changed runtime.** Before the next authorized paid run, adapt and test results-only export, bounded checkpoint lifetime and independent resource deletion. Do not deploy the old storage lifecycle unchanged. No training, inference, cloud mutation or bulk deletion was performed for this policy update.
+
+Exact preceding [state](history/2026-12-03_pre-retention-policy-current-state.txt) and [agent-instruction](history/2026-12-03_pre-retention-policy-agent-instructions.txt) snapshots preserve the earlier requirements without making them current again.
 
 ## Whole-epoch 99% source ablations: completed and analysed
 

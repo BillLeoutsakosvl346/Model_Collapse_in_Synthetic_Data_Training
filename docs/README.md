@@ -7,6 +7,7 @@
 | Scientific protocol and differences between conditions | [Methodology](methodology.md) |
 | Metric formulas, denominators and interpretation limits | [Metric definitions](metrics.md) |
 | Installation, paid launch, monitoring and recovery | [Operations](operations.md) |
+| Measurements-only retention and temporary-model disposal | [Artifact policy](artifact-retention.md) |
 | Actual package responsibilities and intended boundaries | [Architecture](architecture.md) |
 | November module organisation, compatibility and offline verification | [Cleanup record](validation/2026-11-07_repository-organisation.json) / [test map](../tests/README.md) |
 | Conditions, configurations and run identities | [Experiment catalogue](../experiments/catalog.yaml) |
