@@ -1,0 +1,19 @@
+{
+  "checked_on": "2026-12-23",
+  "document": "https://docs.google.com/document/d/1WyQia9SBCOtT9_X4X56BpTihz-X9q9LWZFVapFEB4uk",
+  "tab": "t.0",
+  "heading": "h.mk3u8suzpuqd",
+  "range": "Week 6, sections 13–18",
+  "verified_export_pages": [
+    203,
+    204,
+    205,
+    206,
+    207,
+    208
+  ],
+  "result": "Native text and 107 table cells matched. All four inline charts were present and all six pages visually checked. Prior section unchanged.",
+  "run_id": "20261222T100856Z-full-augbest10-d62f6f",
+  "reproduce_figures": "python -m scripts.analysis.best_ten_week6_figures NEW_OUTPUT_DIRECTORY",
+  "selection_scope": "The smaller choices use the first k of the recorded ten scores at each prompt. The model was trained only with the recorded best-of-ten answers."
+}

@@ -4,6 +4,8 @@ Cambridge Engineering IIB research with OPT-125M, SmolLM2-135M, WikiText-2 and F
 
 ## Experiments and results
 
+See the [research backlog](docs/plans/smollm2-research-backlog.md) for proposed tests of synthetic example selection and gradient directions during collapse.
+
 | Condition | Scientific difference | Recorded result/status |
 | --- | --- | --- |
 | [SmolLM2-135M fraction sweep](comparisons/smollm2_135m_fineweb_completion64_fractions/README.md) | Seven native-tokenizer continuation mixtures; fast two-update compatibility acceptance | [Completed seven-condition report](reports/20261111T210854Z-full-completion64-mixtures/report.md) |

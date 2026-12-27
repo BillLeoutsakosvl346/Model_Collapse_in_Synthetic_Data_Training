@@ -1,0 +1,28 @@
+{
+  "experiment": "smollm2_sgd_best_of_ten_augmentation",
+  "approval": "User instructed launch after the proposed 20% time margin and explanation of candidate generation cost. Applies only to this one best-of-ten run.",
+  "time": 1797934078.0043802,
+  "base_authorization_sha256": "a0af572ce6bf4cf1575d727a7da7155e2bd012e86137189ac62fd290f04c52b0",
+  "signed_smoke_result_sha256": "39023bbd74a1883c832ee4d22bd2dde839edecbba4a4e40dbf842d2c6be6981f",
+  "smoke": "20261222T095023Z-smoke-augbest10-da5877",
+  "runtime_sha256": "9afe5bed7bdb51e6ccedadd7a61bbc920f4c2446e75642faeb312e1be0b2aae4",
+  "protocol_signature": "3e115d28999fd851abd6b4494eac6bbdd8ddc51aca60c154000602f27598ce0c",
+  "forecast_sha256": "21883129610165c7407d9c28ebaa9f1fbfe9a06ce281de906ab090db1f57bf18",
+  "previous_margin": 0.5,
+  "margin": 0.2,
+  "unchanged_limits": {
+    "authorization": "docs/validation/2026-12-22_sgd-best-of-ten-authorization.json",
+    "created_at": 1797932748.9302166,
+    "budget_usd": 17.0,
+    "reserve_usd": 2.0,
+    "validation_cap_usd": 0.2,
+    "validation_max_seconds": 900,
+    "full_max_seconds": 82800
+  },
+  "central_seconds": 63932.024791622054,
+  "two_buffers_seconds": 600,
+  "required_seconds": 77318.42974994646,
+  "cumulative_ceiling": 134,
+  "setup_ceiling": 6.1,
+  "credit_only": true
+}

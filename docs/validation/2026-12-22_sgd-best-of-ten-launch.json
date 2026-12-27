@@ -1,0 +1,65 @@
+{
+  "run_id": "20261222T100856Z-full-augbest10-d62f6f",
+  "observed_at": 1797934675.167282,
+  "phase": "generating",
+  "cycle": 1,
+  "updates_at_handoff": 0,
+  "source_sha256": "9afe5bed7bdb51e6ccedadd7a61bbc920f4c2446e75642faeb312e1be0b2aae4",
+  "config_sha256": "5e635e85df86a8517986deff99acbd52a6cf28b3ff196026b4749d1eaaf1b5fa",
+  "grader_sha256": "db82f4b009154ca888750cd39759b9157ab4dd884cb2d124e847992fa919f9c3",
+  "control_run": "20261221T103239Z-full-augsample-0d3c53",
+  "starting_test_ppl": 17.957976671072558,
+  "starting_validation_ppl": 18.215153439646627,
+  "pretrained_weights_and_probe_identical": true,
+  "protected_remote_progress": [
+    {
+      "time": 1797934572.5092711,
+      "generated": 2560,
+      "supervisor_alive": true,
+      "historical_first_shard_verified": true
+    },
+    {
+      "time": 1797934675.167282,
+      "generated": 5120,
+      "supervisor_alive": true,
+      "historical_first_shard_verified": true
+    }
+  ],
+  "baseline_export_verified": true,
+  "baseline_bundle_sha256": "ddb774906dfa3027fcb34ad75b358ae745d0a9e619d9aeec7a2677fc9abb4fd0",
+  "deadline_utc": "2026-12-23T09:09:03+00:00",
+  "full_launch_sha256": "eae1a58363f197bc1992240dadf6cd5e0101d433c316edb63f1cf978204a7698",
+  "no_paid_volumes": true,
+  "retention": "measurement bundles only",
+  "forecast_at_admission": {
+    "seconds_by_task": {
+      "training": 7132.28917228252,
+      "generation": 53184.7904384095,
+      "primary": 1532.385353528452,
+      "secondary": 564.3718905274707,
+      "export": 213.20182919502258,
+      "scoring": 518.6522307898849,
+      "greedy_probes": 186.33387688919902
+    },
+    "seconds": 63932.024791622054,
+    "padded_seconds": 77018.42974994646,
+    "full_update_seconds": 4.542859345402879,
+    "generated_tokens_per_second": 1158.920107963978,
+    "primary_tokens_per_second": 18239.58962779335,
+    "secondary_tokens_per_second": 29654.760063188092,
+    "max_stage_export_seconds": 19.38198447227478,
+    "forecast_gpu_usd": 10.122570592006824,
+    "padded_guard_usd": 13.692165288879371,
+    "forecast_margin": 0.2,
+    "margin_authorization": "docs/validation/2026-12-22_sgd-best-of-ten-margin.json",
+    "original_forecast_sha256": "21883129610165c7407d9c28ebaa9f1fbfe9a06ce281de906ab090db1f57bf18",
+    "required_seconds": 77318.42974994646
+  },
+  "first_two_shard_seconds": [
+    107.32667455193587,
+    104.92491750186309
+  ],
+  "projection_seconds": 52268.952048736974,
+  "projection_cost_usd": 8.315695910036881,
+  "projection_assumption": "Two full generation shards, 160 batches extrapolated to 31,300. All other phase estimates from acceptance. One million candidates planned."
+}

@@ -1,0 +1,92 @@
+{
+  "approval": "docs/validation/2026-12-25_synthetic-example-utility-authorization.json",
+  "run": "20261225T215215Z-full-utility-ec62f6",
+  "startup": {
+    "phase": "measuring",
+    "cycle": 0,
+    "time": 1798235824.7900996,
+    "step": 2,
+    "block": 0
+  },
+  "recheck": {
+    "healthy": true,
+    "status": {
+      "phase": "measuring",
+      "cycle": 0,
+      "time": 1798235856.1882064,
+      "step": 42,
+      "block": 0
+    },
+    "exports": 1,
+    "deadline": 1798246105
+  },
+  "input_sha256": "8e6583dbbbc054b4e9dc7a80f0e64338af436a92b88baf7558bcae03054a56ba",
+  "private_baseline_sha256": "4e0b311914ff008cda580af9adbd8c4e15a0ea4abceb02647d57c4cfb1c3763e",
+  "runtime": "041bf47074cddd26cd301ba717f7d7b03d67017a24705218da90e1b9da352cbe",
+  "signature": "23c22d44b28618d3c968f7c220eb71d4d3537c0534e03e8246282b2dd2450b19",
+  "acceptance": {
+    "run": "20261225T214654Z-smoke-utility-476886",
+    "checks": 64,
+    "summary": {
+      "anchor_mean": 2.8030856876600367,
+      "blocks": [
+        {
+          "export": 3.685204029083252,
+          "median_abs_gain": 8.983259912387354e-06,
+          "records": 32,
+          "seconds": 33.968087673187256
+        },
+        {
+          "export": 3.414999485015869,
+          "median_abs_gain": 8.866094310833184e-06,
+          "records": 32,
+          "seconds": 33.44193768501282
+        }
+      ],
+      "checkpoints": [
+        "a0d487cdbeb5c74071aecac23d6978e7bad0e5015959eb0c833f5c398767cda0",
+        "a5ae184cb38b9b4472e080d3d2fd01d0b992a6fcbd05dc8335ec7ef510954483"
+      ],
+      "control_worst_doc": 2.9367656679823995e-06,
+      "elapsed": 180.47241044044495,
+      "floor": 2.7573916838719015e-07,
+      "history": [
+        2.8030856876600367
+      ],
+      "peak_gb": 13.080340992,
+      "records": 64,
+      "times": {
+        "adapt": 2.496706247329712,
+        "grader_fit": 7.323279142379761,
+        "grading": 0.02340865135192871,
+        "inputs_export": 3.63694167137146,
+        "reference0": 1.7200307846069336,
+        "reference1": 1.744586706161499,
+        "sample": 8.307490825653076,
+        "teacher": 1.042038917541504
+      }
+    },
+    "results": "fd7ba2b2ae8e142ec6559b56f2483a64df88704082a74b4cfaff3e979ce5c283",
+    "shutdown_verified": true,
+    "validation_cost_estimate_upper_usd": 0.04461948170132107
+  },
+  "forecast": {
+    "measure": 4314.241622924805,
+    "generation": 132.91985321044922,
+    "grade": 75.51192355155945,
+    "adapt": 197.23979353904724,
+    "reference": 27.71693992614746,
+    "export": 120.87713956832886,
+    "seconds": 5169,
+    "padded_seconds": 7903,
+    "estimated_usd": 0.8183469848473867
+  },
+  "deadline": 1798246105,
+  "initial_time": 1798235566.6671424,
+  "rate_gpu_usd": 0.57,
+  "progress_at": 1798235859.5776584,
+  "claims": "Startup evidence only. Generated 2,048 answers from 1,024 documents. Baseline export verified. Both checkpoints required for completion.",
+  "retention": "Container only. Measurements and a few paired examples retained. No paid volumes.",
+  "review": "Independent review checked masks, weighting, document separation and replay. Separated fixed grader cost, added partial retrieval and tightened metric and numerical checks.",
+  "offline": "19 focused tests passed on final invocation, including a simulated complete diagnostic. Four legacy export variants passed in an earlier run."
+}

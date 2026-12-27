@@ -1,6 +1,53 @@
 # Current recorded state
 
-Snapshot refreshed on 3 December 2026. Recorded state is not a live check. Previous snapshots and dated receipts retain earlier authorization/execution chronology.
+Snapshot refreshed on 26 December 2026. Check live status before acting. The [3 December snapshot](history/2026-12-19_pre-augmentation-current-state.txt) preserves earlier instructions and records.
+
+## Individual synthetic-example diagnostic
+
+[Protocol](../comparisons/smollm2_synthetic_example_utility/README.md) · [Authorization](validation/2026-12-25_synthetic-example-utility-authorization.json) · [GPU acceptance and launch](validation/2026-12-25_synthetic-example-utility-launch.json)
+
+The [completed diagnostic](../reports/20261225T215215Z-full-utility-ec62f6/report.md) verified all 4,096 measurements across M0 and M1, including 79 real replay updates. Gradient alignment ranked candidates well at M0 and weakly at M1 on confirmation. The filter did not meet its prespecified criterion. Do not duplicate the run. No Phase 2 training was authorized.
+
+The [completion receipt](validation/2026-12-26_synthetic-example-utility-completion.json) verifies $0.0391 for acceptance and $0.6945 for the main run. Both Pods were deleted. No paid volumes or trained weights remain. All 34 main measurement bundles were recovered from `sgd-utility-v1/RUN_ID/`. The historical cumulative $134 and setup $6.10 ceilings remain.
+
+## Best-of-ten augmentation completed
+
+[Completion receipt](validation/2026-12-23_sgd-best-of-ten-completion.json) · [Perplexity comparison](../reports/20261222T100856Z-full-augbest10-d62f6f/generated/verified-20261223/comparison.csv) · [Zoomed figure](../reports/20261222T100856Z-full-augbest10-d62f6f/generated/comparison-20261223/perplexity.png)
+
+The full run `20261222T100856Z-full-augbest10-d62f6f` completed ten cycles and 1,570 updates. All eleven measurement bundles were recovered and verified. Of one million generated candidates, 100,000 were retained as training targets including seven all-veto fallbacks. Final real test perplexity was 17.768 versus 17.739 with single draws. One seed. Provider charges were $8.1627 for the full run and $0.1254 for validation. No Pods or network volumes remained. Bulk state was deliberately discarded. **Do not relaunch.**
+
+The [22 December authorization](validation/2026-12-22_sgd-best-of-ten-authorization.json) raises the cumulative limit to $134 and keeps the $6.10 setup ceiling. One best-of-ten experiment has $17 including a $2 reserve. All validation attempts together are limited to $0.20 and 15 minutes. Existing credit only. Use temporary container disk and retain verified measurements only.
+
+[GPU validation](../reports/20261222T095023Z-smoke-augbest10-da5877/setup-report.md) passed for `20261222T095023Z-smoke-augbest10-da5877`. The temporary Pod was deleted and all three small exports were verified. The [first admission check](validation/2026-12-22_sgd-best-of-ten-acceptance.json) projected 17.76 hours and required 26.81 hours with a 50% margin.
+
+The user approved a [20% margin for this experiment](validation/2026-12-22_sgd-best-of-ten-margin.json). The [local launcher](../scripts/operations/launch_best_of_ten.py) retained the tested archive, original forecast, both five-minute buffers, limits and independent watchdog. The revised requirement was 21.48 hours. Actual billed runtime was 14 hours 15 minutes.
+
+At [verified startup](validation/2026-12-22_sgd-best-of-ten-launch.json), the original test perplexity and held-out probe matched the sampled control. The worker advanced from 2,560 to 5,120 candidates after SSH disconnection. The baseline bundle was recovered and verified. Only generation was underway at this check. The initial speed projects about 14.5 hours versus 17.76 hours estimated from the smoke test.
+
+## Matched real and sampled extensions completed
+
+[Launch snapshot](validation/2026-12-21_sgd-augmentation-pair-launch.json) and [completion receipt](validation/2026-12-22_sgd-augmentation-pair-completion.json). **Do not relaunch.** Both GPU tests passed. All 22 full measurement bundles were recovered and verified. Each run completed 1,570 updates. The pretrained model scored 17.958 on the test set.
+
+| Condition | Run ID | Final test perplexity |
+| --- | --- | --- |
+| Additional real | `20261221T103239Z-full-augreal-0d3c53` | 17.700 |
+| Additional sampled | `20261221T103239Z-full-augsample-0d3c53` | 17.739 |
+
+The [four-run comparison](../reports/20261222_sgd-augmentation-comparison/report.md) uses the same fixed test pairs. The shared Pod billed 5 h 15 min and $3.0073, plus $0.0882 for validation. No Pods or network volumes remained. Training weights and bulk state were deliberately discarded.
+
+The [additional real](../comparisons/smollm2_sgd_real_augmentation/README.md) and [additional sampled](../comparisons/smollm2_sgd_sampling_augmentation/README.md) conditions reuse the 200,000 prompts, shuffle and 1,570 updates of greedy augmentation. The [input audit](validation/2026-12-21_sgd-augmentation-controls-inputs.json) verifies the ten full prompt arrays. All 100,000 authentic continuations were recovered locally from 12,574 source documents. Sampling uses its own entering checkpoint and has no access to the recovered answers in its input archive.
+
+On 21 December the user requested launch of both controls. The [authorization record](validation/2026-12-21_sgd-augmentation-pair-authorization.json) sets a joint validation limit of $0.20 and 15 minutes within the existing $130 cumulative and $6.10 setup ceilings. The two allocations include a $2 reserve each. One temporary Pod runs the extra-real condition first and then sampling. Each starts from the original pretrained checkpoint. Keep verified measurements only. The completed greedy job and its acceptance remain historical.
+
+## Additional greedy completions completed
+
+The [new SmolLM2 comparison](../comparisons/smollm2_sgd_greedy_augmentation/README.md) retains all 100,000 real pairs and adds 100,000 greedy completions on separate prompts. The full job is `20261219T195320Z-full-aug50-5a15e6`. It is one condition with ten cycles. Its two controls are historical. **Do not relaunch.**
+
+[GPU validation](../reports/20261219T194617Z-smoke-aug50-619418/setup-report.md) passed on the same GPU type. The [full report](../reports/20261219T195320Z-full-aug50-5a15e6/report.md) records 1,570 verified updates across ten cycles. Final test perplexity was 18.613 with augmentation, 17.726 with real data only and 18.586 with replacement. All three started from test PPL 17.95797667 and the same output probe.
+
+The [launch record](validation/2026-12-19_sgd-augmentation-setup-and-launch.json) and [completion receipt](validation/2026-12-21_sgd-augmentation-completion.json) cover deployment and recovery of all eleven result bundles. Weights and optimizer states were deliberately discarded. No Pods or network volumes remained. Runpod billed $2.20 for the full run and $0.056 for validation. The local ledger now uses provider-metered durations. The original shutdown record measured elapsed time until a delayed external check and overestimated the charge.
+
+The [approved allocation](plans/smollm2-sgd-greedy-augmentation.md) is $8 including a $2 reserve and $0.20 maximum for validation across all attempts. The cumulative $130 and historical setup $6.10 limits remain unchanged. The ledger records a one-time settlement for historical vanished storage against itemized provider receipts. Original receipts and pre-settlement ledger bytes are retained privately.
 
 ## Current artifact policy: keep measurements, discard models
 
@@ -8,7 +55,7 @@ On **3 December 2026**, the user instructed us to train, evaluate, keep the rese
 
 The 3 December live audit found **no Pods, network volumes, global volumes or serverless endpoints**. Provider audit entries record system deletions on 1 December. Older EXITED/retained-resource statements below are historical; those disks must not be assumed available. Bulk checkpoints surviving outside Runpod have not been newly verified. Private audit reads are saved in `.state/audits/2026-12-03_runpod-storage-cost-audit.json`.
 
-The legacy launcher code still retains working disks and full backup copies. **This documentation update does not implement automatic deletion or certify a changed runtime.** Before the next authorized paid run, adapt and test results-only export, bounded checkpoint lifetime and independent resource deletion. Do not deploy the old storage lifecycle unchanged. No training, inference, cloud mutation or bulk deletion was performed for this policy update.
+The disposable launch path applies to the additional-data profile. Legacy launchers still retain working disks and full backup copies. Do not deploy the old storage lifecycle unchanged.
 
 Exact preceding [state](history/2026-12-03_pre-retention-policy-current-state.txt) and [agent-instruction](history/2026-12-03_pre-retention-policy-agent-instructions.txt) snapshots preserve the earlier requirements without making them current again.
 

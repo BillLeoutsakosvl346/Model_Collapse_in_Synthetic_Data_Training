@@ -1,0 +1,3 @@
+# Best-of-ten versus single sampling
+
+Test perplexity reached 17.7676 versus 17.7389 with single sampling. The paired change in NLL was +0.001617. The document bootstrap interval was [0.0011854783816973187, 0.0020442532025037137]. In the final cycle selection changed pooled word entropy by -0.347 bits versus the same model’s first draws. These descriptive results use a single training seed. The interval measures test document variation only. After cycle 1 the historical control and selected model can have different weights. A higher grader score alone cannot establish improved generalisation.

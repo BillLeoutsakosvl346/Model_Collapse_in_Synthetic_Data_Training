@@ -2,6 +2,10 @@
 
 These tools read saved evidence. They do not train, provision resources or edit Google Docs. Use new output directories; original reports/raw records remain preserved. Each rebuilt report records input/output hashes, script identity, Git revision and environment.
 
+## SmolLM2 additive training
+
+Run `python -m scripts.analysis.augmentation_figures PATH_TO_ANALYSIS` using the output directory from the [augmentation report](../../comparisons/smollm2_sgd_greedy_augmentation/README.md). The figures compare the real-only, replacement and additional-data trajectories at equal cycle counts and use the 128-pair validation probe for equal update counts. The smoke check is plotted separately.
+
 ## Repeated versus fresh FineWeb completions
 
 Reproduce the completed four-condition comparison from verified local metadata:

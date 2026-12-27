@@ -1,0 +1,73 @@
+{
+  "records": 4096,
+  "floors": 6.136807115808551e-07,
+  "run": "20261225T215215Z-full-utility-ec62f6",
+  "primary": [
+    {
+      "checkpoint": 0,
+      "subset": "confirm",
+      "score": "gradient_dot",
+      "spearman": 0.49685857145411627,
+      "gain": 5.368618552849952e-06,
+      "gain_lower": -4.753818965037371e-06,
+      "gain_upper": 1.6183996161583903e-05,
+      "random": -1.987422331420005e-07,
+      "improvement": 5.5673607859919524e-06,
+      "lower": -4.598447623722652e-06,
+      "upper": 1.7444863496823325e-05,
+      "wins": 320,
+      "losses": 175,
+      "unresolved": 17,
+      "ties": 0,
+      "best_half_minus_random": 8.842205469746477e-06
+    },
+    {
+      "checkpoint": 1,
+      "subset": "confirm",
+      "score": "gradient_dot",
+      "spearman": 0.10774670758529432,
+      "gain": 3.7134561444961134e-06,
+      "gain_lower": -2.3512505387776734e-05,
+      "gain_upper": 2.9143917666214236e-05,
+      "random": 2.382799082899234e-06,
+      "improvement": 1.3306570615968794e-06,
+      "lower": -1.3740944688350785e-05,
+      "upper": 1.5170560895223322e-05,
+      "wins": 265,
+      "losses": 226,
+      "unresolved": 21,
+      "ties": 0,
+      "best_half_minus_random": 2.312333120148627e-06
+    }
+  ],
+  "supported": false,
+  "revision": "e095549f79e9bc710e637d214c9927afb19a5e7cd2f863683f6061c73540fb0c",
+  "runtime": "041bf47074cddd26cd301ba717f7d7b03d67017a24705218da90e1b9da352cbe",
+  "config": "9bf65c1247c6f3edfa2220f1717b404bc9ce3a197a3d998e29805446ed39753f",
+  "inputs": "8e6583dbbbc054b4e9dc7a80f0e64338af436a92b88baf7558bcae03054a56ba",
+  "proof": "12653a4c8aedc26d76d5a3a738390d1ddbf99e892e96cc4f0c1a088c9c7e262c",
+  "versions": {
+    "numpy": "2.1.2",
+    "pandas": "2.2.3",
+    "matplotlib": "3.9.4"
+  },
+  "files": {
+    "audit.npz": "8fdf07dce14d8a52f83eeec4b44510a80cc99655de5a8bc7067f3ad3d5a98850",
+    "choice_M0.png": "65ae3a8b0d299082b2d5fc8f7a5097f09006cceab1a20b0adac221f968706c0d",
+    "choice_M1.png": "b93b5e7507fdb7c01887d0fa43354968792b83a579edbc4cb7fcb1e2f42df2bc",
+    "deciles.csv": "1f13968c97be5711d5df51ccfccf65d3c294c08ebb8dd569be4416b7731b18d4",
+    "examples.json": "a84833146824d207a589effe096e97bbae15d4d5573ff371557853da63e7846f",
+    "gradient_cosine.png": "073205ebb73d9609312e56af898a48d54c5136b038c4da3e65781ee53f62220f",
+    "gradient_dot.png": "e7da7dea28754c5ffbc35972399e20f15eb20f9ded6bc1ac423d1cdc283f5ddd",
+    "gradient_norm.png": "3ab5ae3d1962ef04e153e5d691cdf39e30dc9fc0899e08d7b7dbdd19e90dcf43",
+    "individual.csv": "e2800a489d217509f0cc16d841d8070e4df111555162484af1ecba7baca2efbe",
+    "layers.csv": "43599eb70666f4b04ae0cca29eaacc40b0b27261f12f904f2ed1f27c0b88f407",
+    "predicted.png": "cc592edc41c92bdb4609850a1f68528dc759ae1a95bc8cbebb764663ccc2b005",
+    "scores.csv": "9435ef9974fefeff375c7a09d75e45c73079be2a04300d5fdd4bde08ab46dfe0",
+    "student_nll.png": "1f7f7322919904cdc393d9bc8d0a33bee6d37673f68d67671c2d2e662c084176",
+    "summary.json": "0f0e902e8c3df9060ed492727f08740b8ffbefa4f26a68e800824c2e33337bda",
+    "teacher_advantage.png": "688471fc0dc4b91f59d143f04e3bbc68a9d7aef025cb8aef7f06d1e004ada563",
+    "teacher_nll.png": "a974c398df71b46cac15f2f15a65c0750872399b3a6216c03a6d0fa0ce4cd1cf",
+    "text_score.png": "0270a4dd217cb21528a13da0e906c899bed3f5e19567333a3ca6f12a3806aa3f"
+  }
+}

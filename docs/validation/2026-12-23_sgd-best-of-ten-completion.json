@@ -1,0 +1,100 @@
+{
+  "run_id": "20261222T100856Z-full-augbest10-d62f6f",
+  "checked_at": 1798016207.4417412,
+  "runtime": "9afe5bed7bdb51e6ccedadd7a61bbc920f4c2446e75642faeb312e1be0b2aae4",
+  "configuration": "5e635e85df86a8517986deff99acbd52a6cf28b3ff196026b4749d1eaaf1b5fa",
+  "completion_sha256": "8c6e3695d72716cc83b7f65e66d53df9f93db620f534e284293c35cc5cc6e6bb",
+  "recovery": {
+    "revision": "53ba3d32bc7320cb3dc62ff8a1a2f9b20ac1d297",
+    "complete": true,
+    "scope": "measurements only, no weights or training state",
+    "stages": [
+      {
+        "sha256": "ddb774906dfa3027fcb34ad75b358ae745d0a9e619d9aeec7a2677fc9abb4fd0",
+        "stage_digest": "822a53ed7fae2845bff0d6b99ba60792094e5652106536883b63cf0e30fa568e"
+      },
+      {
+        "sha256": "8c02157959358948319dcde1b6d0d5f27ca944073231bb517d8698174b732d41",
+        "stage_digest": "b21f31f75b63e8cdb9b2c80d3b651121027fb284298b6fe219956659fd888a13"
+      },
+      {
+        "sha256": "150193f23a3dd720dfbe6700369ff38f6a2d5412bf7c357313243248b1e3a4ea",
+        "stage_digest": "71c83c5affd0c8b61049e5b19a94a097f97980d1db24e7661aea1010e201f42d"
+      },
+      {
+        "sha256": "3a33823985e835041596334f6d69c9422eb312f66b6e521d71751ce83ffe76b4",
+        "stage_digest": "706f719e3dd8782465ffb3ba1a11693b184ee172c6ef464571bd818e0ac56610"
+      },
+      {
+        "sha256": "b9603706f3706a34b1258d777f77fae48a3e98a701c1add6c77283a9927f05c1",
+        "stage_digest": "014b916b9bb3cef6c5d5fc4bbfcf8c5c716b96d113dc06f72ee75aa7f76167e7"
+      },
+      {
+        "sha256": "0dce06a8daf313be38d77d5685edb33e4d7042c9a318a18b97d891fb30c6c269",
+        "stage_digest": "a4c97d6c67c5eefde9120d68ce4a82fd95d30b1bf896621bdae847ec756f5521"
+      },
+      {
+        "sha256": "bb082e3dd1e688703b289c552e98de19d0a523727c679bf1ec9a8c1d880c9fed",
+        "stage_digest": "31071899a7c720bc9a93afb3f067deacb664792bce175a0239417091c704a307"
+      },
+      {
+        "sha256": "31ba41cfbaef4045feac868a5b62ed70a536140adc97a439a670adeb1881588f",
+        "stage_digest": "b0f9436abb5e5a4f845764e345f392dcbb1f190dd4f3325a877461be28c84be4"
+      },
+      {
+        "sha256": "0a0d46d498e294f54ae302eb91a531cdf85541d9a761a0ef53df96d71fafe9f1",
+        "stage_digest": "777f5672e11f63f170531abd408d7b9c6d82e966cf2b34ac0310d1c71199f659"
+      },
+      {
+        "sha256": "fa0feed17be1014380b7473d3bbb5851002fb202a39597f1fccbc48aafcaf026",
+        "stage_digest": "2add05941d5c6affe47e605cd5fcef90093b7368eddfb051cb4e3a814511296f"
+      },
+      {
+        "sha256": "abee07c5dbf6597a75c82238a7f70cdb278653ffd24f47a2c578f48528d1dd9a",
+        "stage_digest": "152f7b091859dbf4c6f2ada9d5f9c9e011ed0054d5e3e1f012b4aebc99a28e84"
+      }
+    ]
+  },
+  "report_manifest": "7db5b9dbf7f907a953094d1d7fa147aaa55922ca03cee9ac7a49174dcc553ba7",
+  "zoom_chart": "d704d61770b1a72584476b3e22f3b16f862473f0d5e7598331795138973c2de1",
+  "billing": {
+    "20261222T095023Z-smoke-augbest10-da5877": {
+      "seconds": 788.968,
+      "total_usd": 0.12538289721123874,
+      "disk_usd": 0.00046296301297843456,
+      "deletion_verified": true
+    },
+    "20261222T100856Z-full-augbest10-d62f6f": {
+      "seconds": 51303.785,
+      "total_usd": 8.16268262558151,
+      "disk_usd": 0.039583337609656155,
+      "deletion_verified": true
+    }
+  },
+  "updates": 1570,
+  "test_perplexity": {
+    "real": 17.72565931286429,
+    "augmented50": 18.612632428317397,
+    "sampled50": 17.73894065112057,
+    "extra_real": 17.69988042186693,
+    "best10": 17.76764251202916
+  },
+  "paired_comparison": {
+    "cycle": 10,
+    "before_nll": 2.8757622598289903,
+    "after_nll": 2.877378966625491,
+    "delta_nll": 0.001616706796500722,
+    "before_perplexity": 17.73894065112057,
+    "after_perplexity": 17.76764251202916,
+    "delta_nll_document_bootstrap_95": [
+      0.0011854783816973187,
+      0.0020442532025037137
+    ],
+    "documents": 983,
+    "scored_tokens": 467392
+  },
+  "candidates": 1000000,
+  "winners": 100000,
+  "fallbacks": 7,
+  "retention": "Checksummed measurements only. Pod and container removed, no network volume, no model recovery."
+}

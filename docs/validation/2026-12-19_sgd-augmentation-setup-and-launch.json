@@ -1,0 +1,74 @@
+{
+  "accepted_runtime_sha256": "46ce30dc85b261ded2113cd561d247ad4af92d0f5e70a9151129b86dcca22c65",
+  "accepted_protocol_sha256": "0a2092f7e27d64453b40868465315f92d2909e9286e6feecd21120af0b9d2db8",
+  "smoke_run_id": "20261219T194617Z-smoke-aug50-619418",
+  "full_run_id": "20261219T195320Z-full-aug50-5a15e6",
+  "offline_tests_passed": 192,
+  "postcode_independent_review": true,
+  "smoke_evidence_revision": "bda83d6daf57cbdb9e5bd968cd212b470042fc83",
+  "evidence_scope": "Measurement-only, three smoke stages, including the abandoned and replayed step 8. No trained weights archived.",
+  "verified_smoke_completion_sha256": "09983be38817ea9038a867098495220e690767264a31bb8d098b80cb23d7d0d8",
+  "smoke_shutdown": {
+    "verified_absent_at": 1797709972.4686055,
+    "compute_stop_upper_bound": 1797709972.4686055,
+    "allocated_seconds_upper_bound": 357.12256836891174,
+    "pod_id": "tvr1wq25j96296",
+    "volume_id": null,
+    "estimated_upper_usd": 0.06348845659891764,
+    "provider_observed_seconds": 0.0
+  },
+  "smoke_logical_updates": 14,
+  "smoke_physical_updates": 15,
+  "smoke_max_relative_gradient_reconstruction_error": 3.561535760020352e-07,
+  "full_configuration_sha256": "d169be14d461318045cb0fc6957b2eb63732159de6c7027303e21b20124fb02f",
+  "original_bank": "8c475f058606fed0610d7555128139ea445b2f4753c2a1abc8eccd44e06c9837",
+  "new_prompt_bank": "f3ab32b62fc58a45b7aa93b44fa9568a8a23b6594d237c775ab2e303e56a6416",
+  "pretrained_weights": "a0d487cdbeb5c74071aecac23d6978e7bad0e5015959eb0c833f5c398767cda0",
+  "primary_baseline": {
+    "test": 17.957976671072558,
+    "validation": 18.215153439646627
+  },
+  "shared_baseline_probe_sha256": "698410de6036f1d4586c361f55f4663fe8d84df0d3fda59efb0265e5c606e106",
+  "verified_first_stage": {
+    "revision": "87f9f06ae1d2b577d93a548683cc5a9333166602",
+    "file": "sgd-augmentation-v1/20261219T195320Z-full-aug50-5a15e6/cycle_00.zip",
+    "sha256": "c8d8c469d0046c70d25010ce3ace454175240bcd11818aee61a3a2ed8ec6d3b8",
+    "bytes": 100226,
+    "stage_digest": "2e1174b447eb2cfb39279ab24aba833d6d0b78f8992e4f9fad4fcc53218500f2",
+    "cycle": 0,
+    "export_seconds": 34.343345642089844
+  },
+  "launch_status_observation": {
+    "phase": "training",
+    "cycle": 1,
+    "time": 1797710774.2715795,
+    "step": 4
+  },
+  "observed_utc": "2026-12-19T20:06:15.551675+00:00",
+  "provider_gpu": "NVIDIA RTX PRO 4000 Blackwell",
+  "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+  "provider_storage": "20 GB temporary container. No persistent mounts.",
+  "provider_gpu_hourly_usd": 0.57,
+  "provider_deadline_utc": "2026-12-20T04:53:17+00:00",
+  "automatic_deletion_watchdog_confirmed": true,
+  "detached_training_verified": true,
+  "forecast": {
+    "seconds_by_task": {
+      "training": 7133.703894686866,
+      "generation": 4203.5639036732355,
+      "primary": 1545.1569431086011,
+      "secondary": 567.2970083541529,
+      "export": 372.9060356616974
+    },
+    "seconds": 14422.627785484554,
+    "padded_seconds": 21933.94167822683,
+    "full_update_seconds": 4.543760442475711,
+    "generated_tokens_per_second": 1565.3916892401583,
+    "primary_tokens_per_second": 18088.829179881912,
+    "secondary_tokens_per_second": 29501.853092008256,
+    "max_stage_export_seconds": 33.900548696517944,
+    "forecast_gpu_usd": 2.283582732701721,
+    "padded_guard_usd": 3.8993674094625477
+  },
+  "completion_verified": false
+}

@@ -1,0 +1,104 @@
+{
+  "id": "20261219T195320Z-full-aug50-5a15e6",
+  "verified_on": "2026-12-21",
+  "result_time_utc": "2026-12-19T23:43:25.264766+00:00",
+  "runtime_sha256": "46ce30dc85b261ded2113cd561d247ad4af92d0f5e70a9151129b86dcca22c65",
+  "configuration_sha256": "d169be14d461318045cb0fc6957b2eb63732159de6c7027303e21b20124fb02f",
+  "measurement_receipt_sha256": "ae94823755159289115449fda873d85b7e74de620cdcee97e293218ce2b763d3",
+  "retention": "measurements_only_v1",
+  "bulk_recovery": false,
+  "private_recovery_revision": "878548bd7edb4c6de9d5f5c20bffa0d2a3403394",
+  "checked_stage_archives": 11,
+  "archive_bytes": 11331693,
+  "source_counts": {
+    "real_pairs": 100000,
+    "synthetic_pairs": 100000,
+    "total_scored_targets": 12800000
+  },
+  "logical_updates": 1570,
+  "source_audit": {
+    "smaller_nll_with_real_than_without": 1570,
+    "larger_nll_with_synthetic_than_without": 1570,
+    "mean_gradient_cosine": -0.7731731625306044,
+    "maximum_relative_gradient_error": 3.0318249186931645e-07
+  },
+  "endpoints": [
+    {
+      "arm": "real",
+      "cycle": "10",
+      "validation_nll": "2.8902785913653637",
+      "validation_perplexity": "17.99832308056318",
+      "test_nll": "2.875013268502955",
+      "test_perplexity": "17.72565931286429",
+      "test_nll_median": "2.8911635243402998",
+      "test_nll_p95": "3.89458905362917"
+    },
+    {
+      "arm": "mixed50",
+      "cycle": "10",
+      "validation_nll": "2.9379452167581794",
+      "validation_perplexity": "18.877018253531393",
+      "test_nll": "2.9223972391645985",
+      "test_perplexity": "18.585788678928733",
+      "test_nll_median": "2.9413303015662677",
+      "test_nll_p95": "3.9470263218918262"
+    },
+    {
+      "arm": "augmented50",
+      "cycle": "10",
+      "validation_nll": "2.9400236384047886",
+      "validation_perplexity": "18.916293457971975",
+      "test_nll": "2.9238405130052265",
+      "test_perplexity": "18.612632428317397",
+      "test_nll_median": "2.9463326812401647",
+      "test_nll_p95": "3.94274030399465"
+    }
+  ],
+  "billing_by_role": {
+    "smoke": {
+      "cpuAmount": 0,
+      "diskAmount": 0.00023148150648921728,
+      "diskSpaceBilledGb": 20,
+      "endTime": "2026-12-20T00:00:00Z",
+      "gpuAmount": 0.0561448410153389,
+      "podId": "tvr1wq25j96296",
+      "startTime": "2026-12-19T00:00:00Z",
+      "timeBilledMs": 354599,
+      "totalAmount": 0.056376322521828115
+    },
+    "full": {
+      "cpuAmount": 0,
+      "diskAmount": 0.010648149298503995,
+      "diskSpaceBilledGb": 20,
+      "endTime": "2026-12-20T00:00:00Z",
+      "gpuAmount": 2.189534191042185,
+      "podId": "00t76p0ar6mcu9",
+      "startTime": "2026-12-19T00:00:00Z",
+      "timeBilledMs": 13828637,
+      "totalAmount": 2.200182340340689
+    }
+  },
+  "combined_provider_usd": 2.256558662862517,
+  "provider_pods_remaining": 0,
+  "provider_network_volumes_remaining": 0,
+  "analysis_script_sha256": "e814f49861da9548c0abc07db6eb6ae12ede592c82bba9f5962125a9d8000d19",
+  "figure_script_sha256": "a870c28f56dcfaeb7d3abb862f88f47ea457f7116495738d45e7b2809c9c1f6f",
+  "exported_files": {
+    "records/comparison.csv": "24300d6d71fb6633541693307262e7cc4005775659421c3675bf8fe1545f5094",
+    "records/metrics.csv": "18bd134f72f63c85b2b0fcc8508fd83ab990195c1992cd501ae21cb8d161b22d",
+    "records/per_update.csv": "ae8e8216269e7fb1b77c8f4c1a1212afbac455091e81ad2367e7faad212a2898",
+    "records/probe_effects.csv": "56d57951bae125d2099e6905d66bbf751a70ff475d66c741fa207aae2521dba7",
+    "records/secondary.csv": "d0305b20fac430fd32a5e75a8968ed61a5d013a0a37af44ee0196cbde3b020fd",
+    "records/source_summary.csv": "fa24219b87930dc8c8927c9bb9f03397a461c429b131802e57777f4d77b34495",
+    "figures/distinct_2.png": "e6e50e575c88648674cef8dc69434a2dfed51380f5edc897df0659d10251cdb9",
+    "figures/distinct_3.png": "c23fb8b9c3eaaf1b19b73957d8de46b4542793ff4bf5f87ea9634f1ac10306fd",
+    "figures/effects.png": "8fb85a64d32c3ea42be04b2022e4e186f4e6fb6c3256958be435ec358af7a2a6",
+    "figures/gradients.png": "db5c5350cd8bf19a6e526b6819489575f73ecb0c0b5038a8189eb30e7781a354",
+    "figures/loss.png": "27906c8138cb9fc8f66c419531dc335ef924b0531ea344cec54bf6fd3f170640",
+    "figures/matched_steps.png": "12801f41c1710feca8131230e6a1f4a6137516348e3f4f2d2fe12c6d183d44dd",
+    "figures/mean_within_entropy_nats.png": "d43ab9199af8f5b50e3d99506bdf83ce7fe8b516fd757333cbd88d6fca687b92",
+    "figures/mean_within_repeated_4gram_rate.png": "6f89a39a945970ab0bfbb75aa9c696c37d04a37c7deec3aa88aa88f97c55c457",
+    "figures/test_perplexity.png": "6315e1e406f97b65ec74afb13ef595c78c4fb433d1f45f9476d89dfc1845b797",
+    "figures/token_entropy_nats.png": "1ea9c8033c36cab99b5af227e5e1749039c601f5e925d4b980df53128bf8e0d4"
+  }
+}

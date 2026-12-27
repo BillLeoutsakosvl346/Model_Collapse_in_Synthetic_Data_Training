@@ -1,0 +1,133 @@
+{
+  "accepted": true,
+  "run_id": "20261222T095023Z-smoke-augbest10-da5877",
+  "signature": "3e115d28999fd851abd6b4494eac6bbdd8ddc51aca60c154000602f27598ce0c",
+  "runtime": "9afe5bed7bdb51e6ccedadd7a61bbc920f4c2446e75642faeb312e1be0b2aae4",
+  "grader_sha256": "db82f4b009154ca888750cd39759b9157ab4dd884cb2d124e847992fa919f9c3",
+  "result_sha256": "39023bbd74a1883c832ee4d22bd2dde839edecbba4a4e40dbf842d2c6be6981f",
+  "logical_updates": 14,
+  "physical_updates": 15,
+  "forecast": {
+    "seconds_by_task": {
+      "training": 7132.28917228252,
+      "generation": 53184.7904384095,
+      "primary": 1532.385353528452,
+      "secondary": 564.3718905274707,
+      "export": 213.20182919502258,
+      "scoring": 518.6522307898849,
+      "greedy_probes": 186.33387688919902
+    },
+    "seconds": 63932.024791622054,
+    "padded_seconds": 96198.03718743307,
+    "full_update_seconds": 4.542859345402879,
+    "generated_tokens_per_second": 1158.920107963978,
+    "primary_tokens_per_second": 18239.58962779335,
+    "secondary_tokens_per_second": 29654.760063188092,
+    "max_stage_export_seconds": 19.38198447227478,
+    "forecast_gpu_usd": 10.122570592006824,
+    "padded_guard_usd": 17.10187327776588
+  },
+  "measured_at": 1797933893.6320019,
+  "offline_tests_passed": 24,
+  "reviewed": true,
+  "first_draw_historical_match": true,
+  "review_findings_addressed": [
+    "inclusive veto at 20% repeated word four-grams",
+    "independent candidate audit",
+    "validation example NLL",
+    "checkpoint preflight",
+    "grader and runtime binding",
+    "reject incomplete billing queries"
+  ],
+  "report_manifest_sha256": "0c8c85b54c5e3ccda27b091a6c98b788ebb9a8b232995434ba7a977940baf90c",
+  "result_recovery": {
+    "revision": "9d94af2dca6cb4332ef24b576f28520699afffe1",
+    "complete": true,
+    "scope": "measurements only, no weights or training state",
+    "stages": [
+      {
+        "sha256": "26ff3d2833f17fc44626ef07c5474c60b8ea35b22a4b463ea3eb76834e7c6bb3",
+        "stage_digest": "4af1b14f0c2cf8cb97b6539cc51b7676d3af32b6230ecbdfbdf12caad4d8ee6c"
+      },
+      {
+        "sha256": "75ca325256f16d9dcdc73249f3efd1771728fccc9d766b510436dea4aedc0d93",
+        "stage_digest": "86d6689f9b165a2a3678a31fd95173d11169ba1627079ba87d235f4a2bf24148"
+      },
+      {
+        "sha256": "d14ccff1cf0a42020378a80ed6038fb7fbbae370d35a12b36112e3fc341557a8",
+        "stage_digest": "734f06050085e902c7c183a6bbee215b3ce82b2d155d5434608db1351ffe661b"
+      }
+    ]
+  },
+  "scope": "GPU smoke, two cycles. Historical first-draw hash applies to cycle 1 only.",
+  "provider_deletion_verified": true,
+  "allocated_seconds_bound": 791.4021773338318,
+  "validation_usd_guard_bound": 0.14069372041490344,
+  "billing_observed": [],
+  "full_preflight": {
+    "outcome": "Conservative forecast exceeds authorized deadline",
+    "seconds_required": 96498.03718743307,
+    "seconds_limit": 82800,
+    "retention": "no paid volumes"
+  },
+  "cycles": [
+    {
+      "cycle": 1,
+      "first_mean": 63.41518123945887,
+      "winner_mean": 91.58287516169932,
+      "ties": 53,
+      "vetoes": 38,
+      "fallbacks": 0,
+      "independent_scores": 4000,
+      "audit": {
+        "updates": 7,
+        "final_batch_pairs": 32,
+        "real_present_updates": 7,
+        "mixed_microbatches": 25,
+        "real_pairs": 400,
+        "synthetic_pairs": 400,
+        "maximum_reconstruction_relative_error": 5.067087749637136e-07,
+        "state": {
+          "global_step": 7,
+          "optimizer_history_entries": 0,
+          "scheduler": null,
+          "constant_learning_rate": 0.01
+        },
+        "terminal_reloaded": true,
+        "source_counts_verified": true
+      }
+    },
+    {
+      "cycle": 2,
+      "first_mean": 70.87628393125961,
+      "winner_mean": 95.3145152710522,
+      "ties": 77,
+      "vetoes": 19,
+      "fallbacks": 0,
+      "independent_scores": 4000,
+      "audit": {
+        "updates": 7,
+        "final_batch_pairs": 32,
+        "real_present_updates": 7,
+        "mixed_microbatches": 25,
+        "real_pairs": 400,
+        "synthetic_pairs": 400,
+        "maximum_reconstruction_relative_error": 4.925465194765253e-07,
+        "replay": {
+          "abandoned_recorded_updates": 1,
+          "replayed_first_step": 8,
+          "accepted_attempt": "e7ac0d22e0234cca8203c9f608b2b007",
+          "abandoned_attempts_excluded": true
+        },
+        "state": {
+          "global_step": 14,
+          "optimizer_history_entries": 0,
+          "scheduler": null,
+          "constant_learning_rate": 0.01
+        },
+        "terminal_reloaded": true,
+        "source_counts_verified": true
+      }
+    }
+  ]
+}

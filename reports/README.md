@@ -1,10 +1,22 @@
 # Reports and preserved evidence
 
+The [individual-answer study](20261225T215215Z-full-utility-ec62f6/report.md) measured 4,096 one-step effects. Gradient alignment predicted which answer would help more often at the pretrained checkpoint than after a real-data pass. See the [score comparison](20261225T215215Z-full-utility-ec62f6/generated/predictors-20261226/scorecard.png) and the [research backlog](../docs/plans/smollm2-research-backlog.md).
+
+The [best-of-ten comparison](20261222T100856Z-full-augbest10-d62f6f/generated/verified-20261223/interpretation.md) reached a test perplexity of 17.768, compared with 17.739 for one draw. See the [selection results](20261222T100856Z-full-augbest10-d62f6f/generated/verified-20261223/selection.csv) and [perplexity curves](20261222T100856Z-full-augbest10-d62f6f/generated/week6-20261223/perplexity.png).
+
+The [SGD weight paths](20261114T001352Z-full-completion64-mixtures/generated/update-paths-20261227/weight_path.png) and [synthetic step effects](20261114T001352Z-full-completion64-mixtures/generated/update-paths-20261227/steps_help_hurt.png) use the saved November measurements. The horizontal distance in the first plot sums the lengths of individual updates.
+
+The [extra-real and sampled follow-ups](20261222_sgd-augmentation-comparison/report.md) used the same prompts and batch order as greedy augmentation. Extra real data gave the lowest final test perplexity at 17.700. Sampling scored 17.739.
+
+The [SmolLM2 additional-data comparison](20261219T195320Z-full-aug50-5a15e6/report.md) kept all 100,000 real pairs and added 100,000 greedy completions. Final test perplexity was 18.613, against 17.726 for real-only and 18.586 for replacement. All eleven measurement bundles were recovered.
+
 The completed [50%/80% SmolLM2 SGD study](20261114T150912Z-full-completion64-mixtures/report.md) verifies 1,580 new and 2,370 historical updates. Its Week 5 extension includes source loss shares, combined-gradient cancellation, nonlinear held-out interventions, full/tail accounting and fixed-probe output statistics. [Delivery](../docs/validation/2026-11-14_sgd-mixtures-analysis-and-doc.json) verifies Google Doc pages 170–183, ten square figures, seven tables and unchanged earlier pages. Bulk checkpoint recovery remains separate.
 
 Full experiments measure scientific trajectories; smoke experiments validate the pipeline. All full conditions currently use one seed. A report's recorded recovery scope is not proof of live cloud state or complete bulk restoration. See [current state](../docs/current-state.md) for the latest recorded execution.
 
 ## New pipeline validation
+
+The [SmolLM2 additional-data check](20261219T194617Z-smoke-aug50-619418/setup-report.md) completed 14 logical SGD updates and one replay. All three measurement archives were verified after the temporary GPU Pod was deleted. Full experiment progress is tracked in [current state](../docs/current-state.md).
 
 The [50%/80% SGD mixture smoke](20261114T144856Z-smoke-completion64-mixtures/setup-report.md) passed 146 focused offline tests and twelve GPU/operational checks: sixteen updates plus one replay, exact source reconstruction and both terminal cold restores with identical held-out NLL. Validation took 896.81 paid seconds and approximately USD 0.165 conservatively; temporary resources were removed. These reduced-data measurements validate the pipeline, not the scientific trajectories of the separately authorized full runs.
 

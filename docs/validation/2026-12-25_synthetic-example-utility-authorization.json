@@ -1,0 +1,23 @@
+{
+  "experiment": "smollm2_synthetic_example_utility",
+  "approval": "User approved the proposed Phase 1 plan including review, smoke and conditional automatic diagnostic launch.",
+  "plan": "docs/plans/smollm2-synthetic-example-utility.md",
+  "plan_sha256": "118236ac1d0cc1454851236b98552eb17656611597b8cb7bfe497f19f742309e",
+  "allocation": {
+    "authorization": "docs/validation/2026-12-25_synthetic-example-utility-authorization.json",
+    "created_at": 1798234881.989588,
+    "budget_usd": 4.0,
+    "reserve_usd": 2.0,
+    "validation_cap_usd": 0.2,
+    "validation_max_seconds": 900,
+    "combined_max_seconds": 10800
+  },
+  "recorded_before_usd": 124.89344381750712,
+  "recorded_setup_before_usd": 5.315020279073153,
+  "total_budget_usd": 134,
+  "setup_budget_usd": 6.1,
+  "required_gpu": "NVIDIA RTX PRO 4000 Blackwell",
+  "max_gpu_hourly_usd": 0.57,
+  "existing_credit_only": true,
+  "retention": "Measurements only, temporary container, no persistent disks"
+}

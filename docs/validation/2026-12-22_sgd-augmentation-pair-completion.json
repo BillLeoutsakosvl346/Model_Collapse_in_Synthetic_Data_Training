@@ -1,0 +1,74 @@
+{
+  "checked_on": "2026-12-22",
+  "scope": "Recovered baseline and all ten per-cycle measurement bundles from each new run. Greedy is historical. Checkpoints and bulk training state deliberately discarded.",
+  "historical_greedy": {
+    "id": "20261219T195320Z-full-aug50-5a15e6",
+    "seconds_until_final_measurements": 13797.662522792816,
+    "updates": 1570,
+    "completion_hash": "ae94823755159289115449fda873d85b7e74de620cdcee97e293218ce2b763d3",
+    "result_snapshot": "878548bd7edb4c6de9d5f5c20bffa0d2a3403394",
+    "bundles": 11,
+    "validation_perplexity": 18.916293457971975,
+    "test_perplexity": 18.612632428317397,
+    "mean_synthetic_conditional_nll": 0.013415293264838458,
+    "mean_gradient_cosine": -0.7731731625306045,
+    "unresolved": 0,
+    "n_positive": 1570
+  },
+  "new_runs": [
+    {
+      "id": "20261221T103239Z-full-augreal-0d3c53",
+      "seconds_until_final_measurements": 5544.976766109467,
+      "updates": 1570,
+      "completion_hash": "e692e0d37fd7a6f5e4bca76a92ea0c815447626a075246e623f5653e3fd48026",
+      "result_snapshot": "b6dabc8886d993a986d06fcd846708aaa7fe9ab8",
+      "bundles": 11,
+      "validation_perplexity": 17.973541561192125,
+      "test_perplexity": 17.69988042186693,
+      "analysis_manifest": "ea8f3ae4f3cce7120381833aae7fc34ac6e67a3311d87680e642f3c3018524bc"
+    },
+    {
+      "id": "20261221T103239Z-full-augsample-0d3c53",
+      "seconds_until_final_measurements": 13350.433275222778,
+      "updates": 1570,
+      "completion_hash": "9d45024887cde8e64fcd03304d4af0396f19c22fa33533d66b01d93096811127",
+      "result_snapshot": "b6dabc8886d993a986d06fcd846708aaa7fe9ab8",
+      "bundles": 11,
+      "validation_perplexity": 18.004552460404334,
+      "test_perplexity": 17.73894065112057,
+      "mean_synthetic_conditional_nll": 5.045772757064916e-05,
+      "mean_gradient_cosine": -0.0035086020910146,
+      "unresolved": 7,
+      "n_positive": 913,
+      "analysis_manifest": "bff88b9f5d6e8aa4afca6f1904913fd8394031373c9f8b426e10f0eaf39eb9c7"
+    }
+  ],
+  "same_initial_weights_and_probe": true,
+  "identical_augmented_prompts_and_batch_order": true,
+  "verified_no_pods_or_network_volumes": true,
+  "provider_billed_rows": [
+    {
+      "cpuAmount": 0,
+      "diskAmount": 0.014583334908820689,
+      "diskSpaceBilledGb": 20,
+      "endTime": "2026-12-22T00:00:00Z",
+      "gpuAmount": 2.9926979187875986,
+      "podId": "hybuipa1of1z4p",
+      "startTime": "2026-12-21T00:00:00Z",
+      "timeBilledMs": 18901250,
+      "totalAmount": 3.0072812536964193
+    },
+    {
+      "cpuAmount": 0,
+      "diskAmount": 0.00046296301297843456,
+      "diskSpaceBilledGb": 20,
+      "endTime": "2026-12-22T00:00:00Z",
+      "gpuAmount": 0.08770637586712837,
+      "podId": "y4seaoz325u7mv",
+      "startTime": "2026-12-21T00:00:00Z",
+      "timeBilledMs": 553935,
+      "totalAmount": 0.0881693388801068
+    }
+  ],
+  "comparison_manifest": "628a984c36746387c266349f3c6fb45401496e921c769af0b075c49af2900cd7"
+}

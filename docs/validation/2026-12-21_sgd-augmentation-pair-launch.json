@@ -1,0 +1,108 @@
+{
+  "as_of": "2026-12-21T10:38:48.966961+00:00",
+  "snapshot": "Full training observed on extra real, sampling queued. Check live status before acting.",
+  "accepted_runtime_sha256": "5eae57316bdb2e8f04daea70c6ac66ea434506761a99c2e8c69c0bf7e1834a17",
+  "accepted_protocol_sha256": "b977e6721fbca3f381bf597a300cad4d0d07730f63e1b31d916a0ac469807545",
+  "offline_tests_passed": 17,
+  "smoke_shutdown": {
+    "verified_absent_at": 1797849092.4725196,
+    "compute_stop_upper_bound": 1797849092.4725196,
+    "allocated_seconds_upper_bound": 558.0443861484528,
+    "pod_id": "y4seaoz325u7mv",
+    "volume_id": null,
+    "estimated_upper_usd": 0.09920789087083605,
+    "provider_observed_seconds": 0.0
+  },
+  "conditions": {
+    "smollm2_sgd_real_augmentation": {
+      "smoke_id": "20261221T102103Z-smoke-augreal-33515f",
+      "logical_updates": 14,
+      "physical_updates": 15,
+      "smoke_completion_sha256": "957bd306c0d80f147ccc3b32c7e6500f6bb85464cfb7c52ba2f3bf4ea1287f99",
+      "smoke_measurement_revision": "d3b9a2579e578dd385c550bf1b7bd4b46114457d",
+      "full_id": "20261221T103239Z-full-augreal-0d3c53",
+      "configuration_sha256": "0a6a7ae661e4fb2d937aed0f6d888ff77c3423794ce8ae87fc5041785bed52f0",
+      "forecast": {
+        "seconds_by_task": {
+          "training": 2986.359586340647,
+          "generation": 144.69553733042753,
+          "primary": 1494.8543017000366,
+          "secondary": 561.6872781239023,
+          "export": 364.9016740322113
+        },
+        "seconds": 6152.498377527225,
+        "padded_seconds": 9528.747566290836,
+        "full_update_seconds": 1.9021398639112401,
+        "generated_tokens_per_second": 1245.5394501106105,
+        "primary_tokens_per_second": 18697.52789165708,
+        "secondary_tokens_per_second": 29796.496470244332,
+        "max_stage_export_seconds": 33.172879457473755,
+        "forecast_gpu_usd": 0.9741455764418104,
+        "padded_guard_usd": 1.6939995673405932
+      }
+    },
+    "smollm2_sgd_sampling_augmentation": {
+      "smoke_id": "20261221T102103Z-smoke-augsample-33515f",
+      "logical_updates": 14,
+      "physical_updates": 15,
+      "smoke_completion_sha256": "60c97e5edb459fb20f03e7a8c29d89298c3803a8f713077aa2a17f23272b1d59",
+      "smoke_measurement_revision": "d3b9a2579e578dd385c550bf1b7bd4b46114457d",
+      "full_id": "20261221T103239Z-full-augsample-0d3c53",
+      "configuration_sha256": "3c16e7ba231dabbb6b351962465e76e1dac6dc2c4fac8d68553f05bb453eb07c",
+      "forecast": {
+        "seconds_by_task": {
+          "training": 6870.97109627032,
+          "generation": 4392.925553119923,
+          "primary": 1452.9968126898166,
+          "secondary": 564.5979869910879,
+          "export": 373.2933838367462
+        },
+        "seconds": 14254.784832907893,
+        "padded_seconds": 21682.17724936184,
+        "full_update_seconds": 4.376414711000204,
+        "generated_tokens_per_second": 1497.9138436176374,
+        "primary_tokens_per_second": 19236.16057234032,
+        "secondary_tokens_per_second": 29642.8846464594,
+        "max_stage_export_seconds": 33.93576216697693,
+        "forecast_gpu_usd": 2.2570075985437494,
+        "padded_guard_usd": 3.8546092887754386
+      }
+    }
+  },
+  "original_weights": "a0d487cdbeb5c74071aecac23d6978e7bad0e5015959eb0c833f5c398767cda0",
+  "primary_baseline": {
+    "test": 17.957976671072558,
+    "validation": 18.215153439646627
+  },
+  "verified_baseline": {
+    "revision": "56d2cf8b2a6fb7205b61fc7e16300a2168c9d705",
+    "file": "sgd-augmentation-v1/20261221T103239Z-full-augreal-0d3c53/cycle_00.zip",
+    "sha256": "155109ad75db9c215342075680fc5004ad98a5234cca442f1871a9c52462ffd0",
+    "bytes": 100451,
+    "stage_digest": "96bf89d475b9120c594e9614c8b3034e964f8e5b27f07e4d4b736ce8ed60bbb1",
+    "cycle": 0,
+    "export_seconds": 3.730313777923584
+  },
+  "observed_steps": [
+    6,
+    12
+  ],
+  "observed_cycle": 1,
+  "supervisor_and_watchdog_verified": true,
+  "ordered_ids": [
+    "20261221T103239Z-full-augreal-0d3c53",
+    "20261221T103239Z-full-augsample-0d3c53"
+  ],
+  "allocated_at": "2026-12-21T10:33:19.942697+00:00",
+  "deadline_utc": "2026-12-21T19:33:21+00:00",
+  "pod_id": "hybuipa1of1z4p",
+  "gpu": "NVIDIA RTX PRO 4000 Blackwell",
+  "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+  "region": "EU-RO-1",
+  "storage": "container_only",
+  "disk_gb": 20,
+  "forecast_total_hours": 5.668689780676422,
+  "forecast_full_usd": 3.24668383191892,
+  "guard_max_usd": 5.762133333333334,
+  "scope": "Verified baseline archive. Keep measurement bundles, examples and provenance only. No durable training checkpoints or post-disposal resume."
+}
