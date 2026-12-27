@@ -1,0 +1,40 @@
+experiment_id: smollm2_synthetic_example_utility
+workflow: example_utility
+kind: full
+model: HuggingFaceTB/SmolLM2-135M
+model_revision: 93efa2f097d58c2a74874c7e644dbc9b0cee75a2
+teacher: HuggingFaceTB/SmolLM2-1.7B
+teacher_revision: effd688a12921b4cc83e3312b6feb579f70f9c71
+tokenizer_sha256: 9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c
+original_bank: 8c475f058606fed0610d7555128139ea445b2f4753c2a1abc8eccd44e06c9837
+extra_bank: f3ab32b62fc58a45b7aa93b44fa9568a8a23b6594d237c775ab2e303e56a6416
+seed: 42
+prompts: 1024
+draws: 2
+adapt_pairs: 10000
+reference_pairs: 1024
+audit_pairs: 128
+batch: 128
+microbatch: 32
+learning_rate: 0.01
+optimizer: plain_sgd
+precision: fp32
+generation_decoder: sampling
+generation_batch: 32
+block_size: 64
+new_tokens: 64
+num_beams: 1
+temperature: 1.0
+top_p: 1.0
+top_k: 0
+repetition_penalty: 1.0
+required_gpu: NVIDIA RTX PRO 4000 Blackwell
+required_data_center: EU-RO-1
+required_host_cuda_version: '13.2'
+required_image: runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404
+container_disk_gb: 20
+storage_backend: container_only
+required_environment:
+  torch: 2.8.0+cu128
+  transformers: 4.37.2
+  datasets: 3.4.1

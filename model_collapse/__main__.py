@@ -45,6 +45,26 @@ def main():
         s.add_argument("--generation", type=int, default=0)
         s.add_argument("--config", default="configs/full.yaml")
     a = p.parse_args()
+    if getattr(a,"run_id",None) and "-utility-" in a.run_id:
+        from .cloud.example_utility import operation
+        print(json.dumps(operation(a.command,a.run_id,getattr(a,"out",None)),indent=2))
+        return
+    if a.command in ("launch", "smoke") and a.config:
+        from pathlib import Path
+        if Path(a.config).parent.name=="smollm2_synthetic_example_utility":
+            from .cloud.example_utility import launch
+            if a.gpu or getattr(a,"generations",None):
+                p.error("Use the pinned example utility protocol")
+            print(json.dumps(launch(a.config,a.command),indent=2))
+            return
+        if Path(a.config).is_file() and "smollm2_sgd_augmentation_v1" in Path(a.config).read_text(encoding="utf-8"):
+            from .cloud.augmentation import launch
+            print(json.dumps(launch(a.config, a.command, getattr(a, "generations", None), a.gpu),indent=2))
+            return
+    if getattr(a, "run_id", None) and any(t in a.run_id for t in ("-aug50-", "-augreal-", "-augsample-", "-augbest10-")):
+        from .cloud.augmentation import operation
+        print(json.dumps(operation(a.command,a.run_id,getattr(a,"out",None)),indent=2))
+        return
     if a.command == "diagnose-epoch-branches":
         from .cloud.epoch_ablation import launch
         print(json.dumps(launch(a.config, preflight_only=a.preflight_only), indent=2))

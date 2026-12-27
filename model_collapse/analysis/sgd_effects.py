@@ -77,10 +77,10 @@ def effect_summary(scores, records):
     return result
 
 
-def _collect_updates(root, roots=None):
+def _collect_updates(root, roots=None, *, verified_config=None):
     from ..workflow.completion import child_roots
     from ..science.sgd_effects import verify_seal, ACTIONS
-    root = Path(root); c = read_json(root / "config.json")
+    root = Path(root); c = verified_config or read_json(root / "config.json")
     roots = child_roots(root, c) if roots is None else roots
     rows, layers, summaries, inputs = [], [], [], {}
     expected_probe_identity = None

@@ -394,6 +394,8 @@ def _launch(generations=10, smoke=False, resume_id=None, mode="fresh_base", conf
         c = read_json(PROJECT / "runs" / resume_id / "config.json")
     else:
         c = config(config_path if config_path is not None else PROJECT / "configs" / (("smoke" if smoke else "full") + suffix + ".yaml"))
+        if c.get("storage_backend") == "container_only":
+            raise ValueError("This profile requires the disposable launcher")
         if generations is not None and c["kind"] != "smoke":
             if c.get("workflow") == "paired":
                 for arm in c["arms"].values():

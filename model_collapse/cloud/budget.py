@@ -1,6 +1,16 @@
 """Pure conservative cost estimates; provider observations stay in the ledger."""
 
 def accrued_cost(d, timestamp, kind=None, *, default_volume_hourly=30 * 0.07 / 730):
+    # Apply the provider settlement only to the whole ledger. Filtered historical
+    # allocation queries must never inherit the account-wide payment amount.
+    settled = d.get("settled_billing")
+    if settled and kind in (None, "smoke") and timestamp >= settled["observed_absent_at"]:
+        old = set(settled["launch_ids"])
+        if old.issubset({x["launch_id"] for x in d["launches"]}):
+            recent = {"launches": [x for x in d["launches"] if x["launch_id"] not in old],
+                      "volumes": {k:v for k,v in d["volumes"].items() if k not in settled["volume_ids"]}}
+            return (settled["provider_total" if kind is None else "setup_with_diagnostic_estimates"]
+                    + accrued_cost(recent, timestamp, kind, default_volume_hourly=default_volume_hourly))
     total = 0.0
     for x in d["launches"]:
         if kind == "smoke" and x.get("kind") == "diagnostic":

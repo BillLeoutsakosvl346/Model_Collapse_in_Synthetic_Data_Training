@@ -12,6 +12,8 @@ Current procedures and recovery requirements are in [operations](../../docs/oper
 
 ## Scope and compatibility
 
+[launch_best_of_ten.py](launch_best_of_ten.py) records the one-time local admission for the [best-of-ten experiment](../../comparisons/smollm2_sgd_best_of_ten_augmentation/README.md). It checks the [approved 20% forecast margin](../../docs/validation/2026-12-22_sgd-best-of-ten-margin.json) against the original GPU receipt and keeps the accepted deployment archive unchanged. The full job is already registered. Use the standard status and fetch commands for its ID.
+
 [finish_decoding_validation.py](finish_decoding_validation.py) is a dated restoration-only adapter for the interrupted 10 November greedy/sampling smoke test. It requires all six training stages and their original detached-training proof, keeps the exact deployed worker archive, and verifies fresh restoration progress across SSH disconnection without claiming new training. Its [authorization and source identity](../../docs/validation/2026-11-10_decoding-restoration-authorization.json) are recorded separately. The completed test must not be resumed again; ordinary full runs use the standard launcher.
 
 These adapters encode particular dated authorizations or recovery actions. They retain established paths and, where needed, legacy global patches. A source move in the local candidate does not update a deployed job or transfer an old GPU certificate. Consult the named receipt/current state before invoking any adapter; ordinary future workflows should use explicit configurations and shared cloud helpers.

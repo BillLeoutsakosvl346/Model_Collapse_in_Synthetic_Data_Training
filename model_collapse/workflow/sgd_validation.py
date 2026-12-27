@@ -140,14 +140,14 @@ def _records(stage, *, expected_probe_identity=None, expected_steps=None):
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line], seal
 
 
-def audit_replay(stage, selected_records):
+def audit_replay(stage, selected_records, *, expected_step=5):
     """The one injected exit must replay, rather than duplicate, its first update."""
     stage = Path(stage); selected = read_json(stage / "diagnostics_manifest.json")["attempt_id"]
     abandoned = []
     for path in (stage / "update_diagnostics/attempts").glob("*/updates.jsonl"):
         if path.parent.name != selected:
             abandoned.extend(json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line)
-    if len(abandoned) != 1 or abandoned[0].get("step") != 5 or abandoned[0].get("cycle") != 2:
+    if len(abandoned) != 1 or abandoned[0].get("step") != expected_step or abandoned[0].get("cycle") != 2:
         raise RuntimeError("SGD acceptance must preserve exactly one abandoned first-update attempt")
     before, replayed = abandoned[0], selected_records[0]
     keys = ("step", "cycle", "learning_rate", "batch_indices", "real_pairs", "synthetic_pairs", "total_scored_targets")
@@ -156,7 +156,7 @@ def audit_replay(stage, selected_records):
     if any(abs(before["states"][name]["loss"] - replayed["states"][name]["loss"]) > 1e-6
            for name in ("no_update", "real", "synthetic", "mixed")):
         raise RuntimeError("Replayed SGD probe effects differ from the abandoned attempt")
-    return {"abandoned_recorded_updates": 1, "replayed_first_step": 5,
+    return {"abandoned_recorded_updates": 1, "replayed_first_step": expected_step,
             "accepted_attempt": selected, "abandoned_attempts_excluded": True}
 
 

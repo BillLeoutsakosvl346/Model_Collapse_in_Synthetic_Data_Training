@@ -166,3 +166,26 @@
 /scripts/presentations/*.py text eol=lf
 # Preserve the exact instructions superseded by the disposable-model policy.
 /docs/history/2026-12-03_pre-retention-policy-*.txt -text whitespace=cr-at-eol
+# Stable source identities and measurement bytes for the disposable augmentation run.
+/model_collapse/**/augmentation*.py text eol=lf
+/model_collapse/cloud/disposable.py text eol=lf
+/scripts/analysis/augmentation_figures.py text eol=lf
+/comparisons/smollm2_sgd_greedy_augmentation/** text eol=lf
+/reports/20261219T194617Z-smoke-aug50-619418/validation/** -text whitespace=cr-at-eol
+/docs/history/2026-12-19_pre-augmentation-current-state.txt -text whitespace=cr-at-eol
+# Keep the research exports and their referenced scripts byte-stable on Windows.
+/presentations/2026-11-17_research-story/** -text whitespace=cr-at-eol,-blank-at-eof
+/presentations/2026-11-23_sgd-mixtures/** -text whitespace=cr-at-eol,-blank-at-eof
+/presentations/2026-11-25_project-talk/** -text whitespace=cr-at-eol,-blank-at-eof
+/reports/202612*/** -text whitespace=cr-at-eol,-blank-at-eof
+/reports/20261114T001352Z-full-completion64-mixtures/generated/update-paths-20261227/** -text whitespace=cr-at-eol,-blank-at-eof
+/docs/validation/2026-12-*.json -text whitespace=cr-at-eol
+/docs/plans/smollm2-*.md -text whitespace=cr-at-eol
+/scripts/analysis/augmentation*.py text eol=lf
+/scripts/analysis/best_ten_week6_figures.py text eol=lf
+/scripts/analysis/sgd_update_paths.py text eol=lf
+/scripts/analysis/synthetic_example_predictors.py text eol=lf
+/model_collapse/analysis/best_of_ten.py text eol=lf
+/model_collapse/analysis/example_utility.py text eol=lf
+/model_collapse/science/continuation_grader.py text eol=lf
+/model_collapse/science/utility_inputs.py text eol=lf

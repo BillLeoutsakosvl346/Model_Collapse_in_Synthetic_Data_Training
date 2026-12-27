@@ -3,6 +3,7 @@ from importlib import import_module
 
 
 _ROUTES = {
+    "example_utility": {"worker": "workflow.example_utility:run"},
     "epoch_ablation": {
         "worker": "workflow.epoch_ablation:run",
         "report": "analysis.epoch_ablation:report",

@@ -37,6 +37,9 @@ class BackupPending(RuntimeError):
 
 
 def native_profile(c):
+    if c.get("completion_profile") == "smollm2_sgd_augmentation_v1":
+        from . import augmentation
+        return augmentation
     from . import sgd_profile
     return sgd_profile if sgd_profile.enabled(c) else smollm if smollm.enabled(c) else None
 
@@ -344,8 +347,9 @@ def measure(stage, model, bank, c, weights, cycle):
     from ..science.metrics import diversity, probe_diagnostics
     stage = Path(stage)
     stage.mkdir(parents=True, exist_ok=True)
+    val_export = stage / "validation_sequences.json" if c.get("candidate_selection") else None
     result = {"generation": cycle, "weights_sha256": weights,
-              "validation": _primary(model, bank, "validation", c),
+              "validation": _primary(model, bank, "validation", c, val_export),
               "test": _primary(model, bank, "test", c, stage / "test_sequences.json"), "secondary": {}}
     if c.get("training_chunk_policy") == "repeat_fixed":
         prompt, target, _ = load_pairs(bank, source_collection(c, 1), c["train_pairs_per_cycle"])
@@ -736,6 +740,9 @@ def release_coordinator_gpu():
 
 
 def run(root, validation=False):
+    if read_json(Path(root) / "config.json", {}).get("completion_profile") == "smollm2_sgd_augmentation_v1":
+        from .augmentation import run as run_augmented
+        return run_augmented(Path(root), validation)
     from transformers import AutoTokenizer
     from .. import engine
     from ..hub import backup

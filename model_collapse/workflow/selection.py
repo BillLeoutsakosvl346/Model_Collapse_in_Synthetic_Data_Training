@@ -43,6 +43,17 @@ def training_contract(c):
                         diagnostics=c.get("update_diagnostics"), calibration_reference=c.get("calibration_reference"))
     if c.get("epoch_ablation") is not None:
         settings["epoch_ablation"] = c["epoch_ablation"]
+    if c.get("completion_profile") == "smollm2_sgd_augmentation_v1":
+        settings["augmentation"] = {key: c[key] for key in
+                                    ("completion_profile", "extra_manifest", "train_pairs_per_cycle",
+                                     "mixture_selection_policy", "update_probe_identity")}
+        if "extra_target_source" in c:
+            settings["augmentation"].update({key: c.get(key) for key in
+                ("experiment_id", "extra_target_source", "answer_manifest", "sampling_policy",
+                 "generation_batch", "generation_shard")})
+            settings["augmentation"]["output_probe"] = "greedy"
+            if "candidate_selection" in c:
+                settings["augmentation"]["candidate_selection"] = c["candidate_selection"]
     return digest(settings)
 
 

@@ -1,0 +1,124 @@
+{
+  "original_bank": "8c475f058606fed0610d7555128139ea445b2f4753c2a1abc8eccd44e06c9837",
+  "extra_bank": "f3ab32b62fc58a45b7aa93b44fa9568a8a23b6594d237c775ab2e303e56a6416",
+  "update_probe": "459083803b95659a49ec1a8134cb53f58629fdc5dff8ce829fb887656d4d9b42",
+  "calibration_receipt": "8dc46a4fc9f5bf5cdbc7935d1ef814a735e45acb21d0ba8453eb10d1f0fea842",
+  "extra_bank_builder_contract": "bba664d18d08f6861320907fd351a48b5a8dbb02d48e966f9f0c58b42e31456b",
+  "original_weights_sha256": "a0d487cdbeb5c74071aecac23d6978e7bad0e5015959eb0c833f5c398767cda0",
+  "source": "HuggingFaceFW/fineweb-edu",
+  "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+  "tokenizer": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+  "coverage": {
+    "shard_order": [
+      "sample/10BT/008_00000.parquet",
+      "sample/10BT/012_00000.parquet",
+      "sample/10BT/007_00000.parquet",
+      "sample/10BT/006_00000.parquet",
+      "sample/10BT/013_00000.parquet",
+      "sample/10BT/011_00000.parquet",
+      "sample/10BT/005_00000.parquet",
+      "sample/10BT/002_00000.parquet",
+      "sample/10BT/009_00000.parquet",
+      "sample/10BT/003_00000.parquet",
+      "sample/10BT/004_00000.parquet",
+      "sample/10BT/000_00000.parquet",
+      "sample/10BT/001_00000.parquet",
+      "sample/10BT/010_00000.parquet"
+    ],
+    "read_rows_by_file": {
+      "sample/10BT/008_00000.parquet": 37732
+    }
+  },
+  "rejected_documents": {
+    "identity": 14295,
+    "short": 560,
+    "passage": 303,
+    "duplicate_prompt": 0
+  },
+  "verification_method": "full document IDs, normalized URL and text; exact sliding 64-token passages",
+  "new_prompts": 100000,
+  "unique_document_identities": 12574,
+  "chunks": [
+    {
+      "cycle": 1,
+      "new_prompt_document_count": 1278,
+      "new_prompts": 10000,
+      "original_training_chunk_sha256": "7ea6dbfa0667b1513be5fda14363a1e7b7654ad4069fa5f91724a1535413923d",
+      "extra_prompts_npy": "f817d89267efafdda773be6b7c8ea14167c3faf3bf0f67b1d4ec8b9d8c1ed249",
+      "extra_row_provenance_json": "576afaff104696ff606e3ce1ab913dfaab96fdc1fdf356e51e0d7f4103aa2634"
+    },
+    {
+      "cycle": 2,
+      "new_prompt_document_count": 1196,
+      "new_prompts": 10000,
+      "original_training_chunk_sha256": "061a2a36ac46760b97682742ffecd6d56afae0688eb344f12b4dd0b212c799d2",
+      "extra_prompts_npy": "b1e8b65a0961ec5f8520d3828b7429a83422733c7c866bc013e79ef0f91bb94f",
+      "extra_row_provenance_json": "767babcd69b4516d3c6c42a0344d716cbe9dde9b97be113ebf99433bb48e68ad"
+    },
+    {
+      "cycle": 3,
+      "new_prompt_document_count": 1199,
+      "new_prompts": 10000,
+      "original_training_chunk_sha256": "f0cde784d20ed716d9b68f46222c5c56d66a33d8d02e7cc0c26a7a3bc93a5678",
+      "extra_prompts_npy": "ca0eb0222d61b27d0eecd7ff51046e34a8254b57467db4856c37007c838d2787",
+      "extra_row_provenance_json": "0f2b6466fd0afebdc98653e457c03272d77f3fad4dd08ac1dae514192ebfab08"
+    },
+    {
+      "cycle": 4,
+      "new_prompt_document_count": 1174,
+      "new_prompts": 10000,
+      "original_training_chunk_sha256": "2e2720a3b6b70680639acd740f98844dfdf9a7c2123e96ef0675ff54c2145068",
+      "extra_prompts_npy": "22d067437bf73cb2b40ba63bb974466d95eed89233cbec4c24bc12446d0641b5",
+      "extra_row_provenance_json": "cffadfbd2c4544970b1484124ccf4eb89cfcafdb2adb907b9f7d2ee6f3337f92"
+    },
+    {
+      "cycle": 5,
+      "new_prompt_document_count": 1307,
+      "new_prompts": 10000,
+      "original_training_chunk_sha256": "1a4997781a1d44d894a95382ac2020cfde39bdead1506073c550f84dea4e70b2",
+      "extra_prompts_npy": "6436c9534b8a2791d44f5055d0f466d7fcd80cad850f73aaecb4f8645eb3d11e",
+      "extra_row_provenance_json": "4cf5311dd43fc7873d08e0fc1ae505d6a72a3cc407381289b535f18ecae7e103"
+    },
+    {
+      "cycle": 6,
+      "new_prompt_document_count": 1342,
+      "new_prompts": 10000,
+      "original_training_chunk_sha256": "82b7b7b9865b43019072a30f183cdfdf1ae731884e096676cd12ca29b5ceeba8",
+      "extra_prompts_npy": "480b45eeb690d128039e7e6fad9610111098e4509134a6991afa39db81350028",
+      "extra_row_provenance_json": "ae680e0173a8f3d30e59a6b11e66b4b829726a5e55734784f0bb4b5cc7a2376b"
+    },
+    {
+      "cycle": 7,
+      "new_prompt_document_count": 1189,
+      "new_prompts": 10000,
+      "original_training_chunk_sha256": "db8f31353863e1f9bcdedbc170dda974e332a8932e07df3a3404af636d57f59a",
+      "extra_prompts_npy": "5c487572a3c478220d92617debf3d0312e531ea729de9816a529e0affe3c8260",
+      "extra_row_provenance_json": "c34cc93d99ba5e428898acab524a98cdef694d6a49cfa8b1462af607dbec79c6"
+    },
+    {
+      "cycle": 8,
+      "new_prompt_document_count": 1261,
+      "new_prompts": 10000,
+      "original_training_chunk_sha256": "da084f719458c13a8e848c01f914443aaf37028ca047c669ba937a331b94258f",
+      "extra_prompts_npy": "f52c37e3bbbfc8e67a86841237bf2b2e9fb4703e26d2e29f6207664e303152d6",
+      "extra_row_provenance_json": "ad9ae136352a3dc3027266779773a3b3ed25f4eca8b363bf5cff3b927367591c"
+    },
+    {
+      "cycle": 9,
+      "new_prompt_document_count": 1224,
+      "new_prompts": 10000,
+      "original_training_chunk_sha256": "62b413ffc1f6c4102b4f365b586dbda8ce056968931ae07754574cc369df933e",
+      "extra_prompts_npy": "10454d33da9d5937c6d37a19fa215de8d1c1622a17e6ce159831861fe51e53c0",
+      "extra_row_provenance_json": "214e8630c54e778014d1257503feeba883b8993e3765c10dec59b76fba07346f"
+    },
+    {
+      "cycle": 10,
+      "new_prompt_document_count": 1404,
+      "new_prompts": 10000,
+      "original_training_chunk_sha256": "bf034b69d022ef5ba4b4622d4ecf106176222273605eb8224def97a7598cfd2b",
+      "extra_prompts_npy": "6f5c5d2a5dbadbbbcb3bd6c88f440e0ea83c09cf8ff101079be9de2fcae17e72",
+      "extra_row_provenance_json": "6766ede5f79df88aadfca9380d97ec571ac946e76e1142f1a80aefb687fa0d43"
+    }
+  ],
+  "independent_review": "Zero new prompt matches among saved original training windows, primary evaluation and secondary evaluation arrays. This cannot exclude paraphrases or overlap with the original model pretraining corpus."
+}
