@@ -1,0 +1,154 @@
+[
+  {
+    "position": 1,
+    "page_id": "iib17_s01",
+    "title": "Detecting and Mitigating Model Collapse in Iterative Synthetic Data Training Pipelines for Language Models",
+    "seconds": 18,
+    "role": "Official project title",
+    "skipped": false,
+    "figures": []
+  },
+  {
+    "position": 2,
+    "page_id": "iib17_s02",
+    "title": "AI labs already reuse text and generate more",
+    "seconds": 53,
+    "role": "Why synthetic training text matters now",
+    "skipped": false,
+    "figures": []
+  },
+  {
+    "position": 3,
+    "page_id": "iib17_s04",
+    "title": "We change who writes the ending",
+    "seconds": 61,
+    "role": "A controlled test of learning from earlier model outputs",
+    "skipped": false,
+    "figures": []
+  },
+  {
+    "position": 4,
+    "page_id": "iib17_s03",
+    "title": "Human-only training stays near 18",
+    "seconds": 37,
+    "role": "Progressive SGD trajectory",
+    "skipped": false,
+    "figures": [
+      "full1",
+      "zoom1"
+    ]
+  },
+  {
+    "position": 5,
+    "page_id": "iib17_s29",
+    "title": "Fully synthetic training reaches 1,409",
+    "seconds": 36,
+    "role": "Progressive SGD trajectory",
+    "skipped": false,
+    "figures": [
+      "full2",
+      "zoom2"
+    ]
+  },
+  {
+    "position": 6,
+    "page_id": "iib17_s23",
+    "title": "Even 1% human text changes the trajectory",
+    "seconds": 45,
+    "role": "Progressive SGD trajectory",
+    "skipped": false,
+    "figures": [
+      "full3",
+      "zoom3"
+    ]
+  },
+  {
+    "position": 7,
+    "page_id": "iib17_s19",
+    "title": "At 80% synthetic, the peak is 24.17",
+    "seconds": 30,
+    "role": "Progressive SGD trajectory",
+    "skipped": false,
+    "figures": [
+      "full4",
+      "zoom4"
+    ]
+  },
+  {
+    "position": 8,
+    "page_id": "iib17_s24",
+    "title": "A 50/50 mix finishes close to its start",
+    "seconds": 38,
+    "role": "Progressive SGD trajectory",
+    "skipped": false,
+    "figures": [
+      "full5",
+      "zoom5"
+    ]
+  },
+  {
+    "position": 9,
+    "page_id": "iib17_s11",
+    "title": "The model learns its own endings easily",
+    "seconds": 58,
+    "role": "Loss conditioned on target source",
+    "skipped": false,
+    "figures": [
+      "loss_mixed99",
+      "loss_mixed50"
+    ]
+  },
+  {
+    "position": 10,
+    "page_id": "iib17_s13",
+    "title": "A few human examples carry much of the loss",
+    "seconds": 46,
+    "role": "Weighted loss evidence",
+    "skipped": false,
+    "figures": [
+      "loss_share"
+    ]
+  },
+  {
+    "position": 11,
+    "page_id": "iib17_s20",
+    "title": "The 50/50 model repeats itself more often",
+    "seconds": 50,
+    "role": "Within-answer repetition",
+    "skipped": false,
+    "figures": [
+      "repetition"
+    ]
+  },
+  {
+    "position": 12,
+    "page_id": "iib17_s30",
+    "title": "Entropy tells a different story at two scales",
+    "seconds": 48,
+    "role": "Pooled and within-answer token entropy",
+    "skipped": false,
+    "figures": [
+      "entropy"
+    ]
+  },
+  {
+    "position": 13,
+    "page_id": "iib17_s25",
+    "title": "The most synthetic runs reuse short sequences",
+    "seconds": 41,
+    "role": "Distinct-2 and distinct-3",
+    "skipped": false,
+    "figures": [
+      "distinct"
+    ]
+  },
+  {
+    "position": 14,
+    "page_id": "iib17_s21",
+    "title": "What the 50/50 model reveals",
+    "seconds": 39,
+    "role": "Conclusion",
+    "skipped": false,
+    "figures": []
+  }
+]

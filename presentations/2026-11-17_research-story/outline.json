@@ -1,0 +1,267 @@
+[
+  {
+    "page": 1,
+    "page_id": "iib17_s01",
+    "title": "When models write their training data",
+    "seconds": 33,
+    "skipped": false,
+    "role": "Open with an actual continuation and the research question.",
+    "figures": [],
+    "source_notes": [
+      "reports/20261110T234038Z-full-completion64-decoding/generated/decoding-20261111/examples.json",
+      "data/sample_excerpts.json",
+      "https://docs.google.com/document/d/1WyQia9SBCOtT9_X4X56BpTihz-X9q9LWZFVapFEB4uk/edit",
+      "Shumailov et al., Nature 631, 755–759 (2024). https://doi.org/10.1038/s41586-024-07566-y"
+    ]
+  },
+  {
+    "page": 2,
+    "page_id": "iib17_s04",
+    "title": "Learning from the next 64 tokens",
+    "seconds": 63,
+    "skipped": false,
+    "role": "Establish what gets generated, what is trained, and what the real test measures.",
+    "figures": [],
+    "source_notes": [
+      "docs/methodology.md",
+      "docs/metrics.md",
+      "model_collapse/completion_mixing.py",
+      "https://docs.google.com/document/d/1WyQia9SBCOtT9_X4X56BpTihz-X9q9LWZFVapFEB4uk/edit",
+      "https://docs.google.com/document/d/1L5MvYS4gLw8jF7-F4Guoxl-6RAEAUFoDsvFFKo0nnGA/edit"
+    ]
+  },
+  {
+    "page": 3,
+    "page_id": "iib17_s03",
+    "title": "Generated targets worsened real-text prediction",
+    "seconds": 75,
+    "skipped": false,
+    "role": "Separate recursive deterioration from ordinary data reuse.",
+    "figures": [],
+    "source_notes": [
+      "reports/20261108T173505Z-full-completion64/analysis/four-condition/metrics.csv",
+      "data/early_controls.csv",
+      "reports/20261102T154833Z-full-continued/report.md",
+      "https://docs.google.com/document/d/1WyQia9SBCOtT9_X4X56BpTihz-X9q9LWZFVapFEB4uk/edit"
+    ]
+  },
+  {
+    "page": 4,
+    "page_id": "iib17_s29",
+    "title": "Sampling made self-training less damaging",
+    "seconds": 72,
+    "skipped": false,
+    "role": "Intervene on target construction at a fixed 100% synthetic fraction.",
+    "figures": [
+      "decoder"
+    ],
+    "source_notes": [
+      "reports/20261110T234038Z-full-completion64-decoding/generated/decoding-20261111/metrics.csv",
+      "reports/20261110T234038Z-full-completion64-decoding/generated/decoding-20261111/training_target_statistics.json",
+      "data/sample_excerpts.json",
+      "https://docs.google.com/document/d/1WyQia9SBCOtT9_X4X56BpTihz-X9q9LWZFVapFEB4uk/edit"
+    ]
+  },
+  {
+    "page": 5,
+    "page_id": "iib17_s23",
+    "title": "Real targets reduced drift in both models",
+    "seconds": 76,
+    "skipped": false,
+    "role": "Compare seven measured mixtures within each tokenizer.",
+    "figures": [
+      "fraction"
+    ],
+    "source_notes": [
+      "reports/20261111_fineweb_fraction_audit",
+      "reports/20261111T210854Z-full-completion64-mixtures/report.md",
+      "data/mixtures_decoders.csv",
+      "https://docs.google.com/document/d/1WyQia9SBCOtT9_X4X56BpTihz-X9q9LWZFVapFEB4uk/edit"
+    ]
+  },
+  {
+    "page": 6,
+    "page_id": "iib17_s11",
+    "title": "Real targets supplied nearly half the mean batch loss",
+    "seconds": 63,
+    "skipped": false,
+    "role": "Move from the two-model result to a directly measurable SGD mechanism.",
+    "figures": [
+      "loss"
+    ],
+    "source_notes": [
+      "reports/20261114T001352Z-full-completion64-mixtures/report.md",
+      "reports/20261114T001352Z-full-completion64-mixtures/generated/loss-shares-20261114/cycle_loss_shares.csv",
+      "data/sgd_diagnostics.csv",
+      "docs/metrics.md"
+    ]
+  },
+  {
+    "page": 7,
+    "page_id": "iib17_s13",
+    "title": "Including real targets improved the next step",
+    "seconds": 62,
+    "skipped": false,
+    "role": "Test held-out effects directly at the same model weights.",
+    "figures": [],
+    "source_notes": [
+      "reports/20261114T001352Z-full-completion64-mixtures/report.md",
+      "data/sgd_diagnostics.csv",
+      "docs/metrics.md",
+      "https://docs.google.com/document/d/1WyQia9SBCOtT9_X4X56BpTihz-X9q9LWZFVapFEB4uk/edit"
+    ]
+  },
+  {
+    "page": 8,
+    "page_id": "iib17_s19",
+    "title": "Removing real targets changed the whole epoch",
+    "seconds": 84,
+    "skipped": false,
+    "role": "Test the correction on independently evolving one-epoch branches.",
+    "figures": [
+      "fork"
+    ],
+    "source_notes": [
+      "reports/20261116T195118Z-epoch-ablation/generated/verified-20261116/per_update.csv",
+      "reports/20261116T195118Z-epoch-ablation/generated/verified-20261116/endpoints.csv",
+      "data/sgd_epoch_paths.csv",
+      "model_collapse/science/epoch_ablation.py"
+    ]
+  },
+  {
+    "page": 9,
+    "page_id": "iib17_s21",
+    "title": "The decoder and the real targets both mattered",
+    "seconds": 46,
+    "skipped": false,
+    "role": "Bound the claim and propose one specific control.",
+    "figures": [],
+    "source_notes": [
+      "reports/20261110T234038Z-full-completion64-decoding/generated/decoding-20261111/metrics.csv",
+      "reports/20261114T001352Z-full-completion64-mixtures/report.md",
+      "reports/20261116T195118Z-epoch-ablation/generated/verified-20261116/endpoints.csv",
+      "https://docs.google.com/document/d/1WyQia9SBCOtT9_X4X56BpTihz-X9q9LWZFVapFEB4uk/edit"
+    ]
+  },
+  {
+    "page": 10,
+    "page_id": "iib17_s22",
+    "title": "The starting weights changed the WikiText result",
+    "seconds": 0,
+    "skipped": true,
+    "role": "Compare pretrained reset, fixed-S₀ reset and continued weights.",
+    "figures": [],
+    "source_notes": [
+      "reports/20261020T211121Z-full/consistency_audit.json",
+      "reports/20261027T211852Z-full-reset-s0/report.md",
+      "reports/20261030T180755Z-full-paired-final5/report.md",
+      "reports/20261102T154833Z-full-continued/report.md",
+      "evidence/early_controls.md"
+    ]
+  },
+  {
+    "page": 11,
+    "page_id": "iib17_s02",
+    "title": "Repeated real text showed ordinary overfitting",
+    "seconds": 0,
+    "skipped": true,
+    "role": "Show the fixed-data training and test signals in a 20-epoch control.",
+    "figures": [
+      "real20"
+    ],
+    "source_notes": [
+      "reports/20261110T151528Z-full-completion64/analysis/constant-real20/summary.json",
+      "data/early_controls.csv",
+      "evidence/early_controls.md"
+    ]
+  },
+  {
+    "page": 12,
+    "page_id": "iib17_s06",
+    "title": "The 99% SmolLM2 mixture was still drifting",
+    "seconds": 0,
+    "skipped": true,
+    "role": "Expose the time dimension of the baseline-relative fraction comparison.",
+    "figures": [
+      "mixture_zoom"
+    ],
+    "source_notes": [
+      "reports/20261111T210854Z-full-completion64-mixtures/report.md",
+      "data/mixtures_decoders.csv"
+    ]
+  },
+  {
+    "page": 13,
+    "page_id": "iib17_s30",
+    "title": "Pooled diversity can hide repetition within an output",
+    "seconds": 0,
+    "skipped": true,
+    "role": "Distinguish pooled and within-output measurements on the same 256 outputs.",
+    "figures": [],
+    "source_notes": [
+      "reports/20261110T234038Z-full-completion64-decoding/generated/decoding-20261111/metrics.csv",
+      "data/mixtures_decoders.csv",
+      "docs/metrics.md",
+      "https://docs.google.com/document/d/1L5MvYS4gLw8jF7-F4Guoxl-6RAEAUFoDsvFFKo0nnGA/edit"
+    ]
+  },
+  {
+    "page": 14,
+    "page_id": "iib17_s20",
+    "title": "Two checkpoints finish the same prompt",
+    "seconds": 0,
+    "skipped": true,
+    "role": "Show exact preselected snippets and the display-time decoder.",
+    "figures": [],
+    "source_notes": [
+      "data/sample_excerpts.json",
+      "reports/20261110T234038Z-full-completion64-decoding/generated/decoding-20261111/examples.json",
+      "reports/20261110T234038Z-full-completion64-decoding/generated/decoding-20261111/analysis_manifest.json"
+    ]
+  },
+  {
+    "page": 15,
+    "page_id": "iib17_s25",
+    "title": "Gradient direction and held-out benefit can differ",
+    "seconds": 0,
+    "skipped": true,
+    "role": "Explain vector addition and why an intervention is necessary.",
+    "figures": [],
+    "source_notes": [
+      "reports/20261113T183849Z-gradient-diagnostic/report.md",
+      "data/sgd_adam_checkpoints.csv",
+      "data/sgd_diagnostics.csv",
+      "docs/metrics.md"
+    ]
+  },
+  {
+    "page": 16,
+    "page_id": "iib17_s24",
+    "title": "Lower SGD mixtures overshot, then partly recovered",
+    "seconds": 0,
+    "skipped": true,
+    "role": "Show smaller changes on their own labelled linear scale.",
+    "figures": [
+      "sgd_zoom"
+    ],
+    "source_notes": [
+      "reports/20261114T150912Z-full-completion64-mixtures/report.md",
+      "data/sgd_diagnostics.csv"
+    ]
+  },
+  {
+    "page": 17,
+    "page_id": "iib17_s31",
+    "title": "The complete test agreed across all three forks",
+    "seconds": 0,
+    "skipped": true,
+    "role": "Verify whole-epoch endpoints on the complete test and explain batch order.",
+    "figures": [],
+    "source_notes": [
+      "reports/20261116T195118Z-epoch-ablation/generated/verified-20261116/endpoints.csv",
+      "reports/20261116T195118Z-epoch-ablation/generated/verified-20261116/per_update.csv",
+      "data/sgd_epoch_endpoints.csv",
+      "model_collapse/science/epoch_ablation.py"
+    ]
+  }
+]

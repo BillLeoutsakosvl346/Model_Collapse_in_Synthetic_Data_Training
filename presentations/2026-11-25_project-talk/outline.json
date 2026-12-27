@@ -1,0 +1,171 @@
+[
+  {
+    "position": 1,
+    "page_id": "iib17_s01",
+    "title": "Detecting and Mitigating Model Collapse in Iterative Synthetic Data Training Pipelines for Language Models",
+    "seconds": 15,
+    "role": "Official project title",
+    "skipped": false,
+    "figures": []
+  },
+  {
+    "position": 2,
+    "page_id": "iib17_s02",
+    "title": "Why train on synthetic text?",
+    "seconds": 33,
+    "role": "Human-written text as a limited training resource",
+    "skipped": false,
+    "figures": []
+  },
+  {
+    "position": 3,
+    "page_id": "iib17_s25",
+    "title": "What is model collapse?",
+    "seconds": 39,
+    "role": "Loss of rare patterns and the signs measured in this experiment",
+    "skipped": false,
+    "figures": []
+  },
+  {
+    "position": 4,
+    "page_id": "iib17_s04",
+    "title": "Who writes the second half of each passage?",
+    "seconds": 49,
+    "role": "Model, dataset, original and generated endings",
+    "skipped": false,
+    "figures": []
+  },
+  {
+    "position": 5,
+    "page_id": "iib25_sgd_method",
+    "title": "How does the model choose its next token?",
+    "seconds": 61,
+    "role": "Greedy decoding and the ten-cycle SGD training method",
+    "skipped": false,
+    "figures": []
+  },
+  {
+    "position": 6,
+    "page_id": "iib25_perplexity",
+    "title": "How well does the model predict real endings?",
+    "seconds": 51,
+    "role": "Mathematical definition of the complete-test perplexity",
+    "skipped": false,
+    "figures": []
+  },
+  {
+    "position": 7,
+    "page_id": "iib17_s03",
+    "title": "With original endings, perplexity stays near 18",
+    "seconds": 33,
+    "role": "Progressive SGD trajectory",
+    "skipped": false,
+    "figures": [
+      "full1",
+      "zoom1"
+    ]
+  },
+  {
+    "position": 8,
+    "page_id": "iib17_s29",
+    "title": "At 100% synthetic, perplexity reaches 1,409",
+    "seconds": 23,
+    "role": "Progressive SGD trajectory",
+    "skipped": false,
+    "figures": [
+      "full2",
+      "zoom2"
+    ]
+  },
+  {
+    "position": 9,
+    "page_id": "iib17_s23",
+    "title": "Even 1% original endings changes the result",
+    "seconds": 26,
+    "role": "Progressive SGD trajectory",
+    "skipped": false,
+    "figures": [
+      "full3",
+      "zoom3"
+    ]
+  },
+  {
+    "position": 10,
+    "page_id": "iib17_s19",
+    "title": "At 80% synthetic, the peak is 24.17",
+    "seconds": 20,
+    "role": "Progressive SGD trajectory",
+    "skipped": false,
+    "figures": [
+      "full4",
+      "zoom4"
+    ]
+  },
+  {
+    "position": 11,
+    "page_id": "iib17_s24",
+    "title": "A 50/50 mix finishes close to its start",
+    "seconds": 26,
+    "role": "Progressive SGD trajectory",
+    "skipped": false,
+    "figures": [
+      "full5",
+      "zoom5"
+    ]
+  },
+  {
+    "position": 12,
+    "page_id": "iib17_s11",
+    "title": "Where does the training loss come from?",
+    "seconds": 42,
+    "role": "Real and synthetic shares of training loss",
+    "skipped": false,
+    "figures": [
+      "loss_split_mixed99",
+      "loss_split_mixed50"
+    ]
+  },
+  {
+    "position": 13,
+    "page_id": "iib17_s20",
+    "title": "How many different phrases does the model write?",
+    "seconds": 55,
+    "role": "Distinct-2 and Distinct-3 across generated endings",
+    "skipped": false,
+    "figures": [
+      "distinct"
+    ]
+  },
+  {
+    "position": 14,
+    "page_id": "iib17_s30",
+    "title": "Can a collection of repetitive endings look varied?",
+    "seconds": 53,
+    "role": "Pooled and within-ending token entropy over ten training cycles",
+    "skipped": false,
+    "figures": [
+      "entropy_pooled",
+      "entropy_within"
+    ]
+  },
+  {
+    "position": 15,
+    "page_id": "iib17_s21",
+    "title": "How often does a four-token phrase repeat?",
+    "seconds": 46,
+    "role": "Counting repeats within an ending and the 50/50 conclusion",
+    "skipped": false,
+    "figures": [
+      "repetition"
+    ]
+  },
+  {
+    "position": 16,
+    "page_id": "iib26_future_research",
+    "title": "Which synthetic endings are worth adding?",
+    "seconds": 28,
+    "role": "Next term\u2019s experiments on adding, generating, scoring and selecting endings",
+    "skipped": false,
+    "figures": []
+  }
+]

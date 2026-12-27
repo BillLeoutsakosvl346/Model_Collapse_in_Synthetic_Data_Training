@@ -1,0 +1,60 @@
+{
+  "edition": "2026-11-17_research-story",
+  "local_date": "2026-11-17",
+  "repo_commit_at_start": "4b13426e138567c1058a45dc6e8da9008fad0ba9",
+  "source_documents": [
+    {
+      "id": "1WyQia9SBCOtT9_X4X56BpTihz-X9q9LWZFVapFEB4uk",
+      "title": "4th year project Plan",
+      "revision": "AHj4eMSyQ15wiYPC2tlzRXbS7KYPASIG3GYv0mY--3eBQDKWdNuDJwREgVSKGN1oykoty7XkYIrXO6CCgcWDK8Tkf6qTlII1yKxXrpDEHXQ",
+      "url": "https://docs.google.com/document/d/1WyQia9SBCOtT9_X4X56BpTihz-X9q9LWZFVapFEB4uk",
+      "paragraphs": 3585,
+      "sha256_of_complete_paragraph_text": "de6bac7e0f3b3520c228c201b50ce0bdc3db46201250d87660ab7907c1d05424",
+      "hash_definition": "UTF-8 bytes of all connector paragraphs in document order joined by LF, with no appended newline."
+    },
+    {
+      "id": "1L5MvYS4gLw8jF7-F4Guoxl-6RAEAUFoDsvFFKo0nnGA",
+      "title": "explanation",
+      "revision": "AHj4eMSxjMCLCMfN8i_1R7WGBCKfvXMQPLFqWBOy-fZzEtvfgtaI18i7KkrPGBsnhySrfbn4TWTZ2Hz5acfOlziDXg15mzEnp5sGNQVupHQ",
+      "url": "https://docs.google.com/document/d/1L5MvYS4gLw8jF7-F4Guoxl-6RAEAUFoDsvFFKo0nnGA",
+      "paragraphs": 133,
+      "sha256_of_complete_paragraph_text": "7161e2a74f8d42f4508b5e0e98bb8574c3295e7c68cf5ad6541b0ae7dab89159",
+      "hash_definition": "UTF-8 bytes of all connector paragraphs in document order joined by LF, with no appended newline."
+    }
+  ],
+  "original_presentation": {
+    "id": "1Y4hktQamSbHQcP5rRulqlTvYoPv051ROcUR7HMEA_vM",
+    "revision": "NPtF7VIPTLMKkw",
+    "page_count": 32,
+    "original_google_pdf_sha256": "eaaa624f6ae4c942f0ae04db804124f121af8e5dead369177410f77f1c5871de"
+  },
+  "protocol_and_index_sha256": {
+    "AGENTS.md": "6fa72d57e01176d242e59021180b3039ca18666b68c914f669fbd22d5a37c846",
+    "docs/current-state.md": "f54dc8f35bf1476a42d6184d7c3a50abe674d13be6c4b9355a15f696e68ff5ac",
+    "docs/methodology.md": "7f7c9d64bac2c6205a9e4eeca4043bb11b637d1990e52db2ff7a1e4e4d3164c8",
+    "docs/metrics.md": "bdfb4152bad32024ded0d2584b7733ea2a6d94993274ba4d603a111c3ae44e9b",
+    "experiments/catalog.yaml": "fc48b6c16e5e3e0721552d8cb68ac859d4894716ba7d572def10c46f6b0ebb8c",
+    "reports/README.md": "14f8ed15f2a74baa09b54b21f41817f931cd9a578dfcb260691aa699e07c5158",
+    "model_collapse/completion_mixing.py": "ab9f5ff852751b285a4c335fce150ac543f5caef2e19b4fcfa962614babf6551",
+    "model_collapse/science/sgd_effects.py": "bda72e4c9e70d94b03abd4d49a021f600fc22b01996ba487cd50ddfb7ac39588",
+    "model_collapse/science/epoch_ablation.py": "0d1be78c62b512604749e7c7b0c349babcbe4a2d7d0abe8ca3f35fa258a4f3f2",
+    "model_collapse/science/decoding.py": "bf8ee38c8e1be1815f52d946867a62f46c330fdd619626dee0e7e1d4b3d8e53b"
+  },
+  "input_manifest_sha256": {
+    "data/early_sources.sha256": "2ae12ff3b489b328d08625ed0ba86ef5f218430c9596270d78d0caae69c33366",
+    "data/early_controls.csv": "431dacbcff09724f5293e6bff799abc284e2dd76cc8ccc2bfe6a53d32f86e3ae",
+    "data/mixtures_decoders.csv": "8b8261e18bb636eaa151508bcfc2c68564b551159be489c8b1852d4aa1e25b5e",
+    "data/sample_excerpts.json": "6d7a0eab4b568ca11d2dfda8b78b1d73f785abd82951ba8fe2d0ea2bc6e0cab6",
+    "data/sgd_source_hashes.json": "89d31f15727d513de952dce12ac8e1cc3cb3cc350c81b5f5961fa80fed53d15a",
+    "data/sgd_primary_source_hashes.json": "dd3826a6cf6744a77c5d0fd9c6107d9a29d233673badac45480354795684a5c5",
+    "data/plot_input_hashes.json": "ab849d8ca4c204a7644b797a8da31f59c28bec1a276d579b02361a0d2530bc13"
+  },
+  "raw_lineage": {
+    "early": "data/early_sources.sha256",
+    "mixtures": "The source_file/source_sha256, history_file/history_sha256 and target_stat_file/target_stat_sha256 columns of data/mixtures_decoders.csv identify records at checkpoint level.",
+    "sgd_tracked": "data/sgd_source_hashes.json",
+    "sgd_recovered": "data/sgd_primary_source_hashes.json",
+    "examples": "data/sample_excerpts.json"
+  },
+  "notes": "The previous presentation edition and all original experiment reports remain in their original locations."
+}

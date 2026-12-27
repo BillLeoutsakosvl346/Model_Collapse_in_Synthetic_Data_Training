@@ -1,0 +1,215 @@
+{
+  "deck_id": "1Y4hktQamSbHQcP5rRulqlTvYoPv051ROcUR7HMEA_vM",
+  "revision_id": "K4sdea4hHxQQHg",
+  "pdf_sha256": "245ea0ade954310a103d116da8ada9e94d2472d16981096adda19ced4bc58450",
+  "pdf_bytes": 626601,
+  "slides": 16,
+  "skipped": 0,
+  "speaker_notes_pages": 16,
+  "planned_seconds": 600,
+  "source_series_values_checked": 322,
+  "future_research_bullets": 4,
+  "linked_figures": 16,
+  "workbook_chart_specifications": 20,
+  "measurements_in_visible_series": 248,
+  "chart_workbook": "1poJgLhVXCy5Z11C_NcZ9KPFM0NkV1bdx1KewIw3XlwM",
+  "native_issue_count": 0,
+  "test_set": {
+    "reserved_documents": 1000,
+    "usable_documents": 983,
+    "short_documents": 17,
+    "passages": 7303,
+    "scored_ending_tokens": 467392,
+    "writing_probe_openings": 256
+  },
+  "training_loss_shares": {
+    "mixed99": {
+      "updates_checked": 790,
+      "all_cycles_percent": {
+        "real": 25.771651183592915,
+        "synthetic": 74.22834881640708
+      },
+      "cycle_10_percent": {
+        "real": 49.08766793870399,
+        "synthetic": 50.91233206129602
+      }
+    },
+    "mixed50": {
+      "updates_checked": 790,
+      "all_cycles_percent": {
+        "real": 90.3389127883574,
+        "synthetic": 9.661087211642595
+      },
+      "cycle_10_percent": {
+        "real": 93.34911811269927,
+        "synthetic": 6.650881887300731
+      }
+    }
+  },
+  "entropy_trajectories": {
+    "entropy_pooled": {
+      "checkpoints_per_mixture": 11,
+      "mixtures": 5,
+      "cycle_10_change_50_percent_nats": 0.16012882593191513
+    },
+    "entropy_within": {
+      "checkpoints_per_mixture": 11,
+      "mixtures": 5,
+      "cycle_10_change_50_percent_nats": -0.12863621439287076
+    }
+  },
+  "greedy_decoding_diagram": {
+    "illustrative_percentages": {
+      "now": 50,
+      "still": 25,
+      "part": 15,
+      "all others": 10
+    },
+    "recorded_first_token": "now"
+  },
+  "reveal_pdf_rectangles_pt": {
+    "full": [
+      25.0,
+      137.001,
+      351.0,
+      309.509
+    ],
+    "zoom": [
+      369.0,
+      137.001,
+      695.0,
+      309.509
+    ]
+  },
+  "common_rendered_gridline_pixels": {
+    "full": {
+      "vertical": [
+        258,
+        426,
+        596,
+        764,
+        934
+      ],
+      "horizontal": [
+        38,
+        172,
+        308
+      ]
+    },
+    "zoom": {
+      "vertical": [
+        248,
+        418,
+        590,
+        762,
+        934
+      ],
+      "horizontal": [
+        38,
+        120,
+        200,
+        280,
+        360,
+        442
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page": 1,
+      "page_id": "iib17_s01",
+      "linked_charts": 0,
+      "preview_sha256": "3c3943db5b78917094a868880ae4e21a6fcad0288041b791bac933e655917518"
+    },
+    {
+      "page": 2,
+      "page_id": "iib17_s02",
+      "linked_charts": 0,
+      "preview_sha256": "4e95cb1835f329bbd975240a4fc17c80439e9f815a3d1f9f9fc10fb4fa92e293"
+    },
+    {
+      "page": 3,
+      "page_id": "iib17_s25",
+      "linked_charts": 0,
+      "preview_sha256": "61e3e5454e9c48e2aae0d3d82a1b51f5ea673aaf2c6a8dec264b254d067f6647"
+    },
+    {
+      "page": 4,
+      "page_id": "iib17_s04",
+      "linked_charts": 0,
+      "preview_sha256": "16735bef6813ee33a9afe8509664ef3e0952015081b887a54ca5d02d7aaf7723"
+    },
+    {
+      "page": 5,
+      "page_id": "iib25_sgd_method",
+      "linked_charts": 0,
+      "preview_sha256": "53e849bb30f9a9a7e39b06a54c90a435a0acc1a764b8872c32eb277acc52ea83"
+    },
+    {
+      "page": 6,
+      "page_id": "iib25_perplexity",
+      "linked_charts": 0,
+      "preview_sha256": "6ca98cd691bf24a4bb26488e384162565706a82fdb539689a8f68f6ac8806699"
+    },
+    {
+      "page": 7,
+      "page_id": "iib17_s03",
+      "linked_charts": 2,
+      "preview_sha256": "5ec14deced2f673f824952968d20d5d734526d40b49666910b6afafa98ecbd11"
+    },
+    {
+      "page": 8,
+      "page_id": "iib17_s29",
+      "linked_charts": 2,
+      "preview_sha256": "b38fe9f5c0e2848f6f1abc3e1596bf93ea13a43b05bdec99a23d1b117c802a2d"
+    },
+    {
+      "page": 9,
+      "page_id": "iib17_s23",
+      "linked_charts": 2,
+      "preview_sha256": "88df5c42f7c180ea0de219ab641544a97822cfc283bd128a16cdca3d9bb46eb6"
+    },
+    {
+      "page": 10,
+      "page_id": "iib17_s19",
+      "linked_charts": 2,
+      "preview_sha256": "ec97de297f0a5873d3b0faed187d67dba1b825dd91dff90de7a6191d8a35b70c"
+    },
+    {
+      "page": 11,
+      "page_id": "iib17_s24",
+      "linked_charts": 2,
+      "preview_sha256": "80f793c105b4ed68ad6d60ca6f203d6c31c8bd90d2739a660e68865617eda464"
+    },
+    {
+      "page": 12,
+      "page_id": "iib17_s11",
+      "linked_charts": 2,
+      "preview_sha256": "0dd3dc5fa200aa328b4756babb1e4403feb5005fe95e547a85774751d1e990ec"
+    },
+    {
+      "page": 13,
+      "page_id": "iib17_s20",
+      "linked_charts": 1,
+      "preview_sha256": "ab2a8aa32bb7db2932395c577a6a2be671ab1fb64de3304822883df08f4e8a9a"
+    },
+    {
+      "page": 14,
+      "page_id": "iib17_s30",
+      "linked_charts": 2,
+      "preview_sha256": "496cce779458b196a5c54ce5134279d5d977a83f2fda72db40063680d06434ad"
+    },
+    {
+      "page": 15,
+      "page_id": "iib17_s21",
+      "linked_charts": 1,
+      "preview_sha256": "eb81f53dc7f09f78c88352aa596554247466c31dcb1ee680b42b4439e0546d1c"
+    },
+    {
+      "page": 16,
+      "page_id": "iib26_future_research",
+      "linked_charts": 0,
+      "preview_sha256": "ecaf99fbccdf716bb5dc2ced497ca937c02f36ff10b076de0c34e34583502b4c"
+    }
+  ]
+}

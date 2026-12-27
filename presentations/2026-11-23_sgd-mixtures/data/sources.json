@@ -1,0 +1,23 @@
+{
+  "project_title": "Detecting and Mitigating Model Collapse in Iterative Synthetic Data Training Pipelines for Language Models",
+  "motivation_sources": {
+    "peak_data_talk": "https://www.youtube.com/watch?v=WQQdd6qGxNs&t=500s",
+    "smollm2_recipe": "https://arxiv.org/html/2502.02737",
+    "qwen3_recipe": "https://arxiv.org/html/2505.09388v1#S3.SS1",
+    "filtered_web_2026": "https://arxiv.org/abs/2609.40295",
+    "public_text_stock": "https://proceedings.mlr.press/v235/villalobos24a.html"
+  },
+  "native_presentation": "1Y4hktQamSbHQcP5rRulqlTvYoPv051ROcUR7HMEA_vM",
+  "figure_workbook": "1poJgLhVXCy5Z11C_NcZ9KPFM0NkV1bdx1KewIw3XlwM",
+  "source_sha256": {
+    "reports/20261114T150912Z-full-completion64-mixtures/generated/source-effects-20261114-v2/test_trajectory.csv": "5bf8eeea59d48a28ef8b42f57c5cb1b10f4771dc2d912ca5b71c26aa58eb940a",
+    "reports/20261114T150912Z-full-completion64-mixtures/generated/source-effects-20261114-v2/cycle_source_summary.csv": "7a7618fc41204d3e99b94f3c5fb472696f4f17645c9615b7602f8814f443412f",
+    "reports/20261114T150912Z-full-completion64-mixtures/generated/source-effects-20261114-v2/output_metrics.csv": "250a4513a1c3ec5409a65cb28b926a848e35053523708726c6df2c6b36a55c64",
+    "comparisons/smollm2_sgd_greedy_effects/full.yaml": "101f5898cddf86cac06c87b232f86e27c08832be0d0bc8f27dd2e63d5e329e03",
+    "comparisons/smollm2_sgd_greedy_mixtures/full.yaml": "6cd83532a7904d1d69ed64b08ddddbbdba73197aaec0c0243cd57246aeff4a22",
+    "comparisons/smollm2_sgd_greedy_effects/README.md": "7bf2fdc3a8f9cfbeb5750ffd5fe97bf82b84effb4843f3e7c2ae2f5f6d807b45",
+    "presentations/2026-11-17_research-story/data/sgd_diagnostics.csv": "6125000578a9332238a7c6854a430dfba30a1c5a7bfd1e9bd8f490cd87804a65",
+    "presentations/2026-11-17_research-story/code/native.py": "a0198021e7cd273effe231e76aa46bc8e1cf2b4d0eae74c9fe255599719fc50b",
+    "docs/project/Project_Proposal.docx": "f313541b6ffaff768709292e07e30d4972b77d015ec37fe9904ace2a6b82b068"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "model": "OPT-125M",
+  "cycle": 10,
+  "display_decoder": "five-beam",
+  "selection": "First two predeclared prompts of the 256-prompt fixed validation probe.",
+  "scope": "Examples illustrate behavior. Prevalence comes from the full probe.",
+  "manifest": "reports/20261110T234038Z-full-completion64-decoding/generated/decoding-20261111/analysis_manifest.json",
+  "manifest_sha256": "0b549784021cd7a35276708a1cd4a741e6cb2a859132ff2825eb081812d01f11",
+  "conditions": {
+    "real": {
+      "source_file": "reports/20261110T234038Z-full-completion64-decoding/records/20261106T193918Z-full-completion64-real/seed_42/gen_10/probe_examples.json",
+      "source_sha256": "e4e21261e02af5a5979b42ce8daf597b42bbe00141108df602f8765198b3bb56",
+      "outputs": [
+        {
+          "probe_index": 0,
+          "prompt": "The U.S. Food and Drug Administration (FDA) announced today it will convene its Veterinary Medicine Advisory Committee (VMAC) to consider a salmon that has been genetically engineered to reach its market weight in half the time of conventionally raised salmon.\nThe VMAC meeting, part of a rigorous regulatory process",
+          "generated_continuation": ", is expected to take place in Washington, D.C., this fall.\nThe genetically engineered salmon, which has been genetically engineered to reach its market weight in half the time of conventionally raised salmon, has been genetically engineered to reach its market weight in half the time of conventionally raised salmon.\nThe genetically"
+        },
+        {
+          "probe_index": 1,
+          "prompt": "The Straits of Mackinac connect Lake Michigan and Lake Huron. The Great Lakes represent 20 percent of Earth's surface freshwater. These lakes are relied upon heavily to supply clean drinking water to more than 30 million people, provide a plethora of diverse fish species, and support an abundant wildlife population. The Great Lakes roughly",
+          "generated_continuation": " cover an area of 1.5 million square miles (2.5 million square kilometers).\nThe Great Lakes are the largest freshwater lakes in the world. They are the largest freshwater lakes in the world. They are the largest freshwater lakes in the world. They are the largest freshwater lakes in the world. They are the"
+        }
+      ]
+    },
+    "five-beam": {
+      "source_file": "reports/20261110T234038Z-full-completion64-decoding/records/20261106T193918Z-full-completion64-synthetic/seed_42/gen_10/probe_examples.json",
+      "source_sha256": "3f0002e259e66afc33de22338f11f94de99ea031472313023edf6f76ce2b4502",
+      "outputs": [
+        {
+          "probe_index": 0,
+          "prompt": "The U.S. Food and Drug Administration (FDA) announced today it will convene its Veterinary Medicine Advisory Committee (VMAC) to consider a salmon that has been genetically engineered to reach its market weight in half the time of conventionally raised salmon.\nThe VMAC meeting, part of a rigorous regulatory process",
+          "generated_continuation": ", will consider a salmon that has been genetically engineered to reach its market weight in half the time of conventionally raised salmon. The VMAC meeting, part of a rigorous regulatory process, will consider a salmon that has been genetically engineered to reach its market weight in half the time of conventionally raised salmon. The VMAC"
+        },
+        {
+          "probe_index": 1,
+          "prompt": "The Straits of Mackinac connect Lake Michigan and Lake Huron. The Great Lakes represent 20 percent of Earth's surface freshwater. These lakes are relied upon heavily to supply clean drinking water to more than 30 million people, provide a plethora of diverse fish species, and support an abundant wildlife population. The Great Lakes roughly",
+          "generated_continuation": " represent 20 percent of Earth's surface freshwater. These lakes are relied upon heavily to supply clean drinking water to more than 30 million people, provide a plethora of diverse fish species, and support an abundant wildlife population. The Great Lakes roughly represent 20 percent of Earth's surface freshwater. These lakes are relied upon heavily to supply clean"
+        }
+      ]
+    },
+    "greedy": {
+      "source_file": "reports/20261110T234038Z-full-completion64-decoding/records/20261110T234038Z-full-completion64-decoding-greedy/seed_42/gen_10/probe_examples.json",
+      "source_sha256": "468d76f0bb3de18e095a71912bed5b8af871b095d2daa457de46ba1b1425bd7d",
+      "outputs": [
+        {
+          "probe_index": 0,
+          "prompt": "The U.S. Food and Drug Administration (FDA) announced today it will convene its Veterinary Medicine Advisory Committee (VMAC) to consider a salmon that has been genetically engineered to reach its market weight in half the time of conventionally raised salmon.\nThe VMAC meeting, part of a rigorous regulatory process",
+          "generated_continuation": ", is a meeting of the FDA's Veterinary Medicine Advisory Committee (VMAC) to consider a salmon that has been genetically engineered to reach its market weight in half the time of conventionally raised salmon.\nThe VMAC meeting, part of a rigorous regulatory process, is a meeting of the FDA's Veterinary Medicine Advisory Committee"
+        },
+        {
+          "probe_index": 1,
+          "prompt": "The Straits of Mackinac connect Lake Michigan and Lake Huron. The Great Lakes represent 20 percent of Earth's surface freshwater. These lakes are relied upon heavily to supply clean drinking water to more than 30 million people, provide a plethora of diverse fish species, and support an abundant wildlife population. The Great Lakes roughly",
+          "generated_continuation": " represent 20 percent of Earth's surface freshwater. These lakes are relied upon heavily to supply clean drinking water to more than 30 million people, provide a plethora of diverse fish species, and support an abundant wildlife population. The Great Lakes roughly represent 20 percent of Earth's surface freshwater. These lakes are relied upon heavily to supply clean"
+        }
+      ]
+    },
+    "sampling": {
+      "source_file": "reports/20261110T234038Z-full-completion64-decoding/records/20261110T234038Z-full-completion64-decoding-sampling/seed_42/gen_10/probe_examples.json",
+      "source_sha256": "0047b330db0fb496faa9456292b8397092bda7af05ed2999958f15396b7be7c4",
+      "outputs": [
+        {
+          "probe_index": 0,
+          "prompt": "The U.S. Food and Drug Administration (FDA) announced today it will convene its Veterinary Medicine Advisory Committee (VMAC) to consider a salmon that has been genetically engineered to reach its market weight in half the time of conventionally raised salmon.\nThe VMAC meeting, part of a rigorous regulatory process",
+          "generated_continuation": ", will take place at the U.S. Fish and Wildlife Service (FWS) Fish and Wildlife Service (FWS) Fish and Wildlife Service (FWS) Fish and Wildlife Service (FWS) Fish and Wildlife Service (FWS) Fish and Wildlife Service (FWS) Fish and Wildlife Service (F"
+        },
+        {
+          "probe_index": 1,
+          "prompt": "The Straits of Mackinac connect Lake Michigan and Lake Huron. The Great Lakes represent 20 percent of Earth's surface freshwater. These lakes are relied upon heavily to supply clean drinking water to more than 30 million people, provide a plethora of diverse fish species, and support an abundant wildlife population. The Great Lakes roughly",
+          "generated_continuation": " connect Lake Michigan and Lake Huron. The Great Lakes represent 20 percent of Earth's surface freshwater. These lakes are relied upon heavily to supply clean drinking water to more than 30 million people, provide a plethora of diverse fish species, and support an abundant wildlife population. The Great Lakes roughly connect Lake Michigan and Lake Huron"
+        }
+      ]
+    }
+  }
+}
