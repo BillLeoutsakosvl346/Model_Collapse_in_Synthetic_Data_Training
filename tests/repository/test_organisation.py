@@ -15,6 +15,18 @@ from model_collapse.common import PROJECT, atomic_json, config, read_json
 from scripts.maintenance.check_repository import heading_anchors, markdown_errors, private_path, publication_errors
 
 
+@pytest.mark.parametrize("kind", ["smoke", "full"])
+def test_offline_checker_uses_the_pinned_example_utility_protocol(kind):
+    from model_collapse.science.utility_inputs import DEFINITION, definition
+    from scripts.maintenance.check_repository import check_run_config
+    path = DEFINITION / f"{kind}.yaml"
+    values = definition(kind)
+    check_run_config(path, values)
+    for changed in ({"storage_backend": "network"}, {"learning_rate": 0.1}, {"prompts": 1}):
+        with pytest.raises(ValueError):
+            check_run_config(path, {**values, **changed})
+
+
 @pytest.mark.parametrize("legacy,canonical", [
     ("engine", "science.engine"), ("data", "science.wikitext"),
     ("pipeline", "workflow.wikitext"), ("remote", "cloud.execution"),

@@ -94,8 +94,18 @@ def publication_errors(root, paths):
     return errors
 
 
-def config_errors(root):
+def check_run_config(path, value):
+    """Use the same pinned definition as the utility CLI, without importing cloud clients."""
     from model_collapse.common import config
+    if value.get("workflow") == "example_utility":
+        from model_collapse.science.utility_inputs import NAME, definition
+        if path.parent.name != NAME or value != definition(path.stem):
+            raise ValueError("Unexpected synthetic-example diagnostic configuration")
+    else:
+        config(path)
+
+
+def config_errors(root):
     root = Path(root)
     errors, checked = [], 0
     for folder in ("configs", "experiments", "comparisons"):
@@ -103,7 +113,7 @@ def config_errors(root):
             value = yaml.safe_load(path.read_text(encoding="utf-8"))
             if isinstance(value, dict) and value.get("kind") in ("full", "smoke"):
                 try:
-                    config(path)
+                    check_run_config(path, value)
                     checked += 1
                 except (ValueError, KeyError, TypeError) as e:
                     errors.append(f"{path.relative_to(root)}: {e}")
